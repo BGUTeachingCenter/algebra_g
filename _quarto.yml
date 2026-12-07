@@ -21,9 +21,9 @@ book:
   - chapter_8.qmd    #chapter 10 eigenvalues and eigenvectors
  # - summary.qmd
 
- appendices:
+  appendices:
   - appendix_geometry.qmd
-  
+
   references: references.qmd
   search: true
   sidebar:
