@@ -1,1 +1,1 @@
-# העשרה גיאומטרית {#sec-appendix-geometry}
+# העשרה גיאומטרית {.unnumbered}
