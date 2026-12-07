@@ -20,7 +20,9 @@ book:
   - chapter_7.qmd    #chapter 9 linear transformations
   - chapter_8.qmd    #chapter 10 eigenvalues and eigenvectors
  # - summary.qmd
-  - references.qmd
+ appendices:
+  - appendix_geometry.qmd
+  references: references.qmd
   search: true
   sidebar:
     logo: logo.png
