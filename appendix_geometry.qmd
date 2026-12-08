@@ -1,6 +1,6 @@
 # העשרה גיאומטרית {.unnumbered}
 
-## העשרפרישה ותלות לינארית במישור ובמרחב
+## פרישה ותלות לינארית במישור ובמרחב
 
 <figure id="fig:Span2D">
 <img src="images/Span2D.png" style="width:60.0%" />
