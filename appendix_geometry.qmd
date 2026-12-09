@@ -39,7 +39,7 @@ $$
 אם המישור עובר בראשית, הצגתו היא
 
 $$
-\left\{sv+tw\mid s,t\in\mathbb R\right\}=\mathop{\mathrm{Span}}(v,w)
+.\left\{sv+tw\mid s,t\in\mathbb R\right\}=\mathop{\mathrm{Span}}(v,w)
 $$
 
 זהו תת-מרחב של $\mathbb R^3$ ממימד $2$.
