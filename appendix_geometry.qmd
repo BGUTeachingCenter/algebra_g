@@ -22,7 +22,7 @@ $$
 .\left\{tv\mid t\in\mathbb R\right\}=\mathop{\mathrm{Span}}(v)
 $$
 
-זהו תת-מרחב של $\ma thbb R^2$ ממימד $1$. 
+זהו תת-מרחב של $\mathbb R^2$ ממימד $1$. 
 
 ## מישורים
 
