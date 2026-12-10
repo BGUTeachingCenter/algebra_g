@@ -190,11 +190,6 @@ $$
 
 לעומת זאת, המשוואות $x-2y+5z=4$ ו־$3x-6y+15z=13$ סותרות: כפל המשוואה הראשונה ב־$3$ משאיר את אותם מקדמים אך אגפים ימניים שונים. לכן למישורים אין נקודת חיתוך ואין למערכת פתרון.
 
-::: {#fig:TwoPlanesIntersection .figure}
-![](simulations/Infinite-Planes.html?embed=1){width=800 height=800}
-<figcaption>שני מישורים הנחתכים לאורך ישר</figcaption>
-:::
-
 ::: {#fig:IntersectionSum .figure}
 ![](simulations/IntersectionSum.html?embed=1){width=720 height=720}
  <figcaption>תת-מרחב אחד הוא ישר (בירוק) ותת-המרחב השני הוא מישור (בצהוב), כאשר החיתוך (נקודה) מופיע באדום והסכום (כל המרחב) מופיע בכחול</figcaption>
