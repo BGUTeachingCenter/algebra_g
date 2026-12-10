@@ -89,7 +89,7 @@ $$
 כאשר אגף ימין הוא אפס, הישר עובר בראשית, וקבוצת הפתרונות היא הפרישה של וקטור הכיוון. למשל:
 
 $$
-.\left\{(x,y)\in\mathbb R^2\middle x+2y=0\right\}
+.\left\{(x,y)\in\mathbb R^2\mid x+2y=0\right\}
 =\left\{t(2,-1)\mid t\in\mathbb R\right\}
 = \mathop{\mathrm{Span}}(2,-1)
 $$
