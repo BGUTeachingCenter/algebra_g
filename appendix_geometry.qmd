@@ -114,12 +114,12 @@ $$
 
 אם נסמן את $x$ ב־$s$ ואת $y$ ב־$t$, נקבל את ההצגה הפרמטרית
 $$
-.\left\{(0,0,d/c)+s(1,0,-a/c)+t(0,1,-b/c)\mid s,t\in\mathbb R\right\}
+.\left\{(0,0,\frac{d}{c})+s(1,0,-\frac{a}{c})+t(0,1,-\frac{b}{c})\mid s,t\in\mathbb R\right\}
 $$
 
 כאשר $d=0$, נקודת ההתחלה היא הראשית, ולכן המישור עובר בראשית וקבוצת הפתרונות היא
 
-$$.\mathop{\mathrm{Span}}\left(\begin{pmatrix}1\\0\\-a/c\end{pmatrix},\begin{pmatrix}0\\1\\-b/c\end{pmatrix}\right)$$
+$$.\mathop{\mathrm{Span}}\left(\begin{pmatrix}1\\0\\-\frac{a}{c}\end{pmatrix},\begin{pmatrix}0\\1\\-\frac{b}{c}\end{pmatrix}\right)$$
 
 ## פרישה ותלות לינארית במישור ובמרחב
 
