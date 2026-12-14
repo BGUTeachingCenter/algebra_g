@@ -677,102 +677,7 @@ $(\text{א})\impliedby(\text{ג})+(\text{ב})$: לפי ההנחות מתקיים
 ::: remark
 מהו הקשר  לפעולות החיבור והכפל בסקלר על מטריצות? נסתכל על המקרה הפרטי של העתקות לינאריות $T_A,T_B:\mathbb{F}^n\to\mathbb{F}^m$ המוגדרות ע\"י מטריצות $A,B\in\mathbb{M}_{m\times n}(\mathbb{F})$. לכל $v\in\mathbb{F}^n$ מתקיים $$.(T_A+T_B)(v)=T_A(v)+T_B(v)=Av+Bv=(A+B)v=T_{A+B}(v)$$ או באופן תמציתי: $$T_A+T_B=T_{A+B}$$ באופן דומה, לכל $v\in\mathbb{F}^n$ ולכל $\alpha\in \mathbb{F}$ מתקיים $$.(\alpha\cdot T_A)(v)=\alpha\cdot T_A(v)=\alpha\cdot Av=(\alpha\cdot A)v=T_{\alpha\cdot A}(v)$$ ובקצרה: $$\alpha\cdot T_A=T_{\alpha\cdot A}$$ לסיכום, הראינו שבמקרה הפרטי לעיל יש התאמה בין הפעולות על העתקות לינאריות לפעולות המתאימות על מטריצות. בקרוב נראה איך ניתן לייצג העתקה לינארית כללית ע\"י מטריצה, ונוכיח את הקשר הכללי בין העתקות לינאריות, מטריצות והפעולות עליהן.
 :::
-בינתיים, נגדיר עוד פעולה שמוכרת מעולם הפונקציות:
 
-::: definition
-יהיו $T:V\to W$ ו- $S:W\to U$ העתקות לינאריות. אז ההרכבה $S\circ T:V\to U$ מוגדרת ע\"י $$.(S\circ T)(v)=S(T(v))$$
-:::
-![הרכבה כפעולה דו-שלבית](images/Composition.png){#fig-Composition width="60%" fig-align="center"}
-
-::: {.example #exm-composition}
-א.  יהיו $T:\mathbb{R}^2\to\mathbb{R}^2$ ו- $S:\mathbb{R}^2\to \mathbb{R}^3$ המוגדרות ע\"י $$.S\begin{pmatrix}x\\y\end{pmatrix}=\begin{pmatrix}2x\\3y\\4x-y\end{pmatrix},\quad T\begin{pmatrix}x\\y\end{pmatrix}=\begin{pmatrix}x+y\\x-y\end{pmatrix}$$ ההרכבה $S\circ T:\mathbb{R}^2\to \mathbb{R}^3$ מוגדרת ומתקיים $$\begin{aligned}
-    (S\circ T)\begin{pmatrix}x\\y\end{pmatrix}&=S\left(T\begin{pmatrix}x\\y\end{pmatrix}\right)=S\begin{pmatrix}x+y\\x-y\end{pmatrix}=\begin{pmatrix}2(x+y)\\3(x-y)\\4(x+y)-(x-y)\end{pmatrix} \\
-    &=\begin{pmatrix}2x+2y\\3x-3y\\3x+5y\end{pmatrix}
-    \end{aligned}$$ שימו לב שההרכבה $T\circ S$ לא מוגדרת במקרה זה, כי הטווח $\mathbb{R}^3$ של $S$ אינו מוכל בתחום $\mathbb{R}^2$ של $T$.
-
-ב.  יהיו $T:\mathbb{R}^3\to\mathbb{M}_{2\times 2}(\mathbb{R})$ ו- $S:\mathbb{M}_{2\times 2}(\mathbb{R})\to \mathbb{R}^4$ המוגדרות ע\"י $$.S\begin{pmatrix}
-    a & b \\
-    c & d
-    \end{pmatrix}=\begin{pmatrix}a\\a+b\\b+c\\c+d\end{pmatrix},\quad T\begin{pmatrix}x\\y\\z\end{pmatrix}=\begin{pmatrix}
-    x & x+z \\
-    y+z & y
-    \end{pmatrix}$$ ההרכבה $S\circ T:\mathbb{R}^3\to\mathbb{R}^4$ מוגדרת ומתקיים $$\begin{aligned}
-    (S\circ T)\begin{pmatrix}x\\y\\z\end{pmatrix}&=S\left(T\begin{pmatrix}x\\y\\z\end{pmatrix}\right)=S\begin{pmatrix}
-    x & x+z \\
-    y+z & y
-    \end{pmatrix}=\begin{pmatrix}x\\x+(x+z)\\(x+z)+(y+z)\\(y+z)+y\end{pmatrix} \\
-    &=\begin{pmatrix}x\\2x+z\\x+y+2z\\2y+z\end{pmatrix}
-    \end{aligned}$$
-:::
-::: exercise
-יהיו $T:V\to W$ ו- $S:W\to U$ ה\"ל. הוכיחו כי $S\circ T$ היא ה\"ל.
-:::
-::: {.callout-note collapse="true" title="פתרון"}
-יהיו $v_1,v_2\in V$ ו- $\alpha\in\mathbb{F}$. נשתמש בלינאריות של $T,S$ ונקבל: $$\begin{aligned}
-(S\circ T)(v_1+v_2)&=S(T(v_1+v_2))=S(T(v_1)+T(v_2))=S(T(v_1))+S(T(v_2)) \\
-&=(S\circ T)(v_1)+(S\circ T)(v_2)
-\end{aligned}$$ באופן דומה: $$(S\circ T)(\alpha v_1)=S(T(\alpha v_1))=S(\alpha T(v_1))=\alpha S(T(v_1))=\alpha (S\circ T)(v_1)$$
-:::
-כעת נראה שבמקרה הפרטי של העתקות לינאריות המוגדרות ע\"י מטריצות, ההרכבה (אם היא מוגדרת) מתאימה לכפל מטריצות.
-
-::: {.proposition #prp-homeo}
-*יהיו $A\in\mathbb{M}_{m\times n}(\mathbb{F}),B\in\mathbb{M}_{n\times k}(\mathbb{F})$. עבור ההעתקות הלינאריות $T_A:\mathbb{F}^n\to\mathbb{F}^m,T_B:\mathbb{F}^k\to\mathbb{F}^n$ ההרכבה $T_A\circ T_B:\mathbb{F}^k\to\mathbb{F}^m$ מוגדרת ומתקיים $$.T_A\circ T_B=T_{AB}$$*
-:::
-::: proof
-לכל $v\in\mathbb{F}^k$ מתקיים $$.(T_A\circ T_B)(v)=T_A(T_B(v))=T_A(Bv)=A(Bv)=(AB)v=T_{AB}(v)$$ ולכן $$.T_A\circ T_B=T_{AB}$$
-:::
-::: example
-נחזור לסעיף א' בדוגמה -@exm-composition. שם מתקיים $S=T_A,T=T_B$ כאשר $$.A=\begin{pmatrix}
-2 & 0 \\
-0 & 3 \\
-4 & -1
-\end{pmatrix},\quad B=\begin{pmatrix}
-1 & 1 \\
-1 & -1
-\end{pmatrix}$$ מתקיים $$.AB=\begin{pmatrix}
-2 & 2 \\
-3 & -3 \\
-3 & 5
-\end{pmatrix}$$ זו דרך נוספת לראות כי מתקיים $$.(S\circ T)\begin{pmatrix}x\\y\end{pmatrix}=(T_A\circ T_B)\begin{pmatrix}x\\y\end{pmatrix}=T_{AB}\begin{pmatrix}x\\y\end{pmatrix}=\begin{pmatrix}
-2 & 2 \\
-3 & -3 \\
-3 & 5
-\end{pmatrix}\begin{pmatrix}x\\y\end{pmatrix}=\begin{pmatrix}2x+2y\\3x-3y\\3x+5y\end{pmatrix}$$
-:::
-::: remark
-יש אנלוגיה בין הרכבה של העתקות לינאריות לבין כפל מטריצות. בפרט, אין חוק חילוף להרכבה גם אם לשתי ההרכבות יש אותו תחום וטווח. כלומר, עבור העתקות לינאריות $S,T:V\to V$ לא בהכרח מתקיים $T\circ S=S\circ T$. בתור דוגמה נגדית ניקח $V=\mathbb{R}^2$ עם $$.T\begin{pmatrix}x\\y\end{pmatrix}=\begin{pmatrix}y\\x\end{pmatrix},\quad S\begin{pmatrix}x\\y\end{pmatrix}=\begin{pmatrix}x\\0\end{pmatrix}$$ שימו לב כי $T$ היא שיקוף ביחס לישר $y=x$, ואילו $S$ היא הטלה על ציר $x$. נחשב את ההרכבות ונקבל: $$\begin{aligned}
-(T\circ S)\begin{pmatrix}x\\y\end{pmatrix}&=T\begin{pmatrix}x\\0\end{pmatrix}=\begin{pmatrix}0\\x\end{pmatrix} \\
-(S\circ T)\begin{pmatrix}x\\y\end{pmatrix}&=S\begin{pmatrix}y\\x\end{pmatrix}=\begin{pmatrix}y\\0\end{pmatrix}
-\end{aligned}$$ אם כן, מתקיים $T\circ S\neq S\circ T$.
-
-::: {#fig-ReflectProject .figure}
-<!-- TODO: הקובץ simulations/Composition.html מעולם לא הועלה לריפו; בינתיים תמונה סטטית -->
-![](simulations/ReflectProject.png){width=800}
-<figcaption>בכל צד יש אותו וקטור קלט כחול <span class="math inline"><em>v</em></span>, אחריו וקטור ירוק (פלט ראשון) ולבסוף וקטור אדום (הפלט של ההרכבה הרלוונטית)</figcaption>
-:::
-:::
-התרגיל הבא מראה קשר בין הרכבה לגרעין ותמונה.
-
-::: {.exercise #exr-composition}
-יהיו $T:V\to W$ ו- $S:W\to U$ ה\"ל. הוכיחו כי:
-
-א.  $$\mathop{\mathrm{Ker}}(T)\subseteq \mathop{\mathrm{Ker}}(S\circ T)$$
-
-ב.  $$\mathop{\mathrm{Im}}(S\circ T)\subseteq \mathop{\mathrm{Im}}(S)$$
-
-ג.  אם $S\circ T$ חח״ע, אז $T$ חח״ע.
-
-ד.  אם $S\circ T$ על, אז $S$ על.
-:::
-::: {.callout-note collapse="true" title="פתרון"}
-א.  יהי $v\in\mathop{\mathrm{Ker}}(T)$. לפי ההגדרות וטענה -@prp-more-linearity, מתקיים $$.(S\circ T)(v)=S(T(v))=S(0_W)=0_U$$ כלומר $v\in\mathop{\mathrm{Ker}}(S\circ T)$, ולכן $$.\mathop{\mathrm{Ker}}(T)\subseteq \mathop{\mathrm{Ker}}(S\circ T)$$
-
-ב.  יהי $w\in\mathop{\mathrm{Im}}(S\circ T)$. לפי ההגדרה, קיים $v\in V$ כך ש- $$.w=(S\circ T)(v)=S(T(v))$$ זה מראה כי $S$ שולחת את $T(v)$ ל- $w$, ולכן $w\in\mathop{\mathrm{Im}}(S)$. מכאן נקבל $$.\mathop{\mathrm{Im}}(S\circ T)\subseteq \mathop{\mathrm{Im}}(S)$$
-
-ג.  נניח כי $S\circ T$ חח״ע. לפי טענה -@prp-injective מתקיים $\mathop{\mathrm{Ker}}(S\circ T)=\Set{0_V}$, ולפי סעיף א' נובע כי $$.\Set{0_V}\subseteq \mathop{\mathrm{Ker}}(T)\subseteq \mathop{\mathrm{Ker}}(S\circ T)=\Set{0_V}$$ מכאן $\mathop{\mathrm{Ker}}(T)=\Set{0_V}$, ושוב לפי הטענה (בכיוון ההפוך שלה) נובע כי $T$ חח״ע.
-
-ד.  נניח כי $S\circ T$ על, כלומר $\mathop{\mathrm{Im}}(S\circ T)=U$. לפי סעיף ב' נובע כי $$.U=\mathop{\mathrm{Im}}(S\circ T)\subseteq \mathop{\mathrm{Im}}(S)=U$$ לכן $\mathop{\mathrm{Im}}(S)=U$, כלומר $S$ על.
-:::
 ## מטריצות מייצגות של העתקות לינאריות
 
 יהי $V$ מ\"ו מעל $\mathbb{F}$. בפרק -@sec-vectorspaces דיברנו על וקטורי קוארדינטות, שהם דרך להציג וקטורים ב- $V$ באופן מוכר יותר כוקטורים ב- $\mathbb{F}^n$. זו דרך נוחה לבדוק מושגים כמו פרישה ותלות לינארית (או אי-תלות לינארית) ע\"י דירוג המטריצה המתאימה. בהינתן בסיס סדור $B=\Set{v_1,...,v_n}$ של $V$, לכל וקטור $v\in V$ יש סקלרים יחידים $\alpha_1,...,\alpha_n\in\mathbb{F}$ עבורם מתקיים $$.v=\alpha_1 v_1+...+\alpha_n v_n$$ בהתאם, הגדרנו את וקטור הקוארדינטות של $v$ לפי $B$: $$[v]_B=\begin{pmatrix}\alpha_1\\\vdots\\\alpha_n\end{pmatrix}$$
@@ -1774,4 +1679,103 @@ $S_A$ אינה חח״ע: נתון כי $A$ אינה הפיכה, ולכן קיי�
     |
     \end{array}
     \end{pmatrix}=\mathbf{0}_{n\times n}$$ קיבלנו כי $0_{n\times n}\neq B_v\in\mathop{\mathrm{Ker}}(S_A)$, ולכן $\mathop{\mathrm{Ker}}(S_A)\neq \Set{0_{n\times n}}$. זה מראה כי $S_A$ אינה חח״ע.
+:::
+
+## העשרה: הרכבה של העתקות לינאריות
+
+בינתיים, נגדיר עוד פעולה שמוכרת מעולם הפונקציות:
+
+::: definition
+יהיו $T:V\to W$ ו- $S:W\to U$ העתקות לינאריות. אז ההרכבה $S\circ T:V\to U$ מוגדרת ע\"י $$.(S\circ T)(v)=S(T(v))$$
+:::
+![הרכבה כפעולה דו-שלבית](images/Composition.png){#fig-Composition width="60%" fig-align="center"}
+
+::: {.example #exm-composition}
+א.  יהיו $T:\mathbb{R}^2\to\mathbb{R}^2$ ו- $S:\mathbb{R}^2\to \mathbb{R}^3$ המוגדרות ע\"י $$.S\begin{pmatrix}x\\y\end{pmatrix}=\begin{pmatrix}2x\\3y\\4x-y\end{pmatrix},\quad T\begin{pmatrix}x\\y\end{pmatrix}=\begin{pmatrix}x+y\\x-y\end{pmatrix}$$ ההרכבה $S\circ T:\mathbb{R}^2\to \mathbb{R}^3$ מוגדרת ומתקיים $$\begin{aligned}
+    (S\circ T)\begin{pmatrix}x\\y\end{pmatrix}&=S\left(T\begin{pmatrix}x\\y\end{pmatrix}\right)=S\begin{pmatrix}x+y\\x-y\end{pmatrix}=\begin{pmatrix}2(x+y)\\3(x-y)\\4(x+y)-(x-y)\end{pmatrix} \\
+    &=\begin{pmatrix}2x+2y\\3x-3y\\3x+5y\end{pmatrix}
+    \end{aligned}$$ שימו לב שההרכבה $T\circ S$ לא מוגדרת במקרה זה, כי הטווח $\mathbb{R}^3$ של $S$ אינו מוכל בתחום $\mathbb{R}^2$ של $T$.
+
+ב.  יהיו $T:\mathbb{R}^3\to\mathbb{M}_{2\times 2}(\mathbb{R})$ ו- $S:\mathbb{M}_{2\times 2}(\mathbb{R})\to \mathbb{R}^4$ המוגדרות ע\"י $$.S\begin{pmatrix}
+    a & b \\
+    c & d
+    \end{pmatrix}=\begin{pmatrix}a\\a+b\\b+c\\c+d\end{pmatrix},\quad T\begin{pmatrix}x\\y\\z\end{pmatrix}=\begin{pmatrix}
+    x & x+z \\
+    y+z & y
+    \end{pmatrix}$$ ההרכבה $S\circ T:\mathbb{R}^3\to\mathbb{R}^4$ מוגדרת ומתקיים $$\begin{aligned}
+    (S\circ T)\begin{pmatrix}x\\y\\z\end{pmatrix}&=S\left(T\begin{pmatrix}x\\y\\z\end{pmatrix}\right)=S\begin{pmatrix}
+    x & x+z \\
+    y+z & y
+    \end{pmatrix}=\begin{pmatrix}x\\x+(x+z)\\(x+z)+(y+z)\\(y+z)+y\end{pmatrix} \\
+    &=\begin{pmatrix}x\\2x+z\\x+y+2z\\2y+z\end{pmatrix}
+    \end{aligned}$$
+:::
+::: exercise
+יהיו $T:V\to W$ ו- $S:W\to U$ ה\"ל. הוכיחו כי $S\circ T$ היא ה\"ל.
+:::
+::: {.callout-note collapse="true" title="פתרון"}
+יהיו $v_1,v_2\in V$ ו- $\alpha\in\mathbb{F}$. נשתמש בלינאריות של $T,S$ ונקבל: $$\begin{aligned}
+(S\circ T)(v_1+v_2)&=S(T(v_1+v_2))=S(T(v_1)+T(v_2))=S(T(v_1))+S(T(v_2)) \\
+&=(S\circ T)(v_1)+(S\circ T)(v_2)
+\end{aligned}$$ באופן דומה: $$(S\circ T)(\alpha v_1)=S(T(\alpha v_1))=S(\alpha T(v_1))=\alpha S(T(v_1))=\alpha (S\circ T)(v_1)$$
+:::
+כעת נראה שבמקרה הפרטי של העתקות לינאריות המוגדרות ע\"י מטריצות, ההרכבה (אם היא מוגדרת) מתאימה לכפל מטריצות.
+
+::: {.proposition #prp-homeo}
+*יהיו $A\in\mathbb{M}_{m\times n}(\mathbb{F}),B\in\mathbb{M}_{n\times k}(\mathbb{F})$. עבור ההעתקות הלינאריות $T_A:\mathbb{F}^n\to\mathbb{F}^m,T_B:\mathbb{F}^k\to\mathbb{F}^n$ ההרכבה $T_A\circ T_B:\mathbb{F}^k\to\mathbb{F}^m$ מוגדרת ומתקיים $$.T_A\circ T_B=T_{AB}$$*
+:::
+::: proof
+לכל $v\in\mathbb{F}^k$ מתקיים $$.(T_A\circ T_B)(v)=T_A(T_B(v))=T_A(Bv)=A(Bv)=(AB)v=T_{AB}(v)$$ ולכן $$.T_A\circ T_B=T_{AB}$$
+:::
+::: example
+נחזור לסעיף א' בדוגמה -@exm-composition. שם מתקיים $S=T_A,T=T_B$ כאשר $$.A=\begin{pmatrix}
+2 & 0 \\
+0 & 3 \\
+4 & -1
+\end{pmatrix},\quad B=\begin{pmatrix}
+1 & 1 \\
+1 & -1
+\end{pmatrix}$$ מתקיים $$.AB=\begin{pmatrix}
+2 & 2 \\
+3 & -3 \\
+3 & 5
+\end{pmatrix}$$ זו דרך נוספת לראות כי מתקיים $$.(S\circ T)\begin{pmatrix}x\\y\end{pmatrix}=(T_A\circ T_B)\begin{pmatrix}x\\y\end{pmatrix}=T_{AB}\begin{pmatrix}x\\y\end{pmatrix}=\begin{pmatrix}
+2 & 2 \\
+3 & -3 \\
+3 & 5
+\end{pmatrix}\begin{pmatrix}x\\y\end{pmatrix}=\begin{pmatrix}2x+2y\\3x-3y\\3x+5y\end{pmatrix}$$
+:::
+::: remark
+יש אנלוגיה בין הרכבה של העתקות לינאריות לבין כפל מטריצות. בפרט, אין חוק חילוף להרכבה גם אם לשתי ההרכבות יש אותו תחום וטווח. כלומר, עבור העתקות לינאריות $S,T:V\to V$ לא בהכרח מתקיים $T\circ S=S\circ T$. בתור דוגמה נגדית ניקח $V=\mathbb{R}^2$ עם $$.T\begin{pmatrix}x\\y\end{pmatrix}=\begin{pmatrix}y\\x\end{pmatrix},\quad S\begin{pmatrix}x\\y\end{pmatrix}=\begin{pmatrix}x\\0\end{pmatrix}$$ שימו לב כי $T$ היא שיקוף ביחס לישר $y=x$, ואילו $S$ היא הטלה על ציר $x$. נחשב את ההרכבות ונקבל: $$\begin{aligned}
+(T\circ S)\begin{pmatrix}x\\y\end{pmatrix}&=T\begin{pmatrix}x\\0\end{pmatrix}=\begin{pmatrix}0\\x\end{pmatrix} \\
+(S\circ T)\begin{pmatrix}x\\y\end{pmatrix}&=S\begin{pmatrix}y\\x\end{pmatrix}=\begin{pmatrix}y\\0\end{pmatrix}
+\end{aligned}$$ אם כן, מתקיים $T\circ S\neq S\circ T$.
+
+::: {#fig-ReflectProject .figure}
+<!-- TODO: הקובץ simulations/Composition.html מעולם לא הועלה לריפו; בינתיים תמונה סטטית -->
+![](simulations/ReflectProject.png){width=800}
+<figcaption>בכל צד יש אותו וקטור קלט כחול <span class="math inline"><em>v</em></span>, אחריו וקטור ירוק (פלט ראשון) ולבסוף וקטור אדום (הפלט של ההרכבה הרלוונטית)</figcaption>
+:::
+:::
+התרגיל הבא מראה קשר בין הרכבה לגרעין ותמונה.
+
+::: {.exercise #exr-composition}
+יהיו $T:V\to W$ ו- $S:W\to U$ ה\"ל. הוכיחו כי:
+
+א.  $$\mathop{\mathrm{Ker}}(T)\subseteq \mathop{\mathrm{Ker}}(S\circ T)$$
+
+ב.  $$\mathop{\mathrm{Im}}(S\circ T)\subseteq \mathop{\mathrm{Im}}(S)$$
+
+ג.  אם $S\circ T$ חח״ע, אז $T$ חח״ע.
+
+ד.  אם $S\circ T$ על, אז $S$ על.
+:::
+::: {.callout-note collapse="true" title="פתרון"}
+א.  יהי $v\in\mathop{\mathrm{Ker}}(T)$. לפי ההגדרות וטענה -@prp-more-linearity, מתקיים $$.(S\circ T)(v)=S(T(v))=S(0_W)=0_U$$ כלומר $v\in\mathop{\mathrm{Ker}}(S\circ T)$, ולכן $$.\mathop{\mathrm{Ker}}(T)\subseteq \mathop{\mathrm{Ker}}(S\circ T)$$
+
+ב.  יהי $w\in\mathop{\mathrm{Im}}(S\circ T)$. לפי ההגדרה, קיים $v\in V$ כך ש- $$.w=(S\circ T)(v)=S(T(v))$$ זה מראה כי $S$ שולחת את $T(v)$ ל- $w$, ולכן $w\in\mathop{\mathrm{Im}}(S)$. מכאן נקבל $$.\mathop{\mathrm{Im}}(S\circ T)\subseteq \mathop{\mathrm{Im}}(S)$$
+
+ג.  נניח כי $S\circ T$ חח״ע. לפי טענה -@prp-injective מתקיים $\mathop{\mathrm{Ker}}(S\circ T)=\Set{0_V}$, ולפי סעיף א' נובע כי $$.\Set{0_V}\subseteq \mathop{\mathrm{Ker}}(T)\subseteq \mathop{\mathrm{Ker}}(S\circ T)=\Set{0_V}$$ מכאן $\mathop{\mathrm{Ker}}(T)=\Set{0_V}$, ושוב לפי הטענה (בכיוון ההפוך שלה) נובע כי $T$ חח״ע.
+
+ד.  נניח כי $S\circ T$ על, כלומר $\mathop{\mathrm{Im}}(S\circ T)=U$. לפי סעיף ב' נובע כי $$.U=\mathop{\mathrm{Im}}(S\circ T)\subseteq \mathop{\mathrm{Im}}(S)=U$$ לכן $\mathop{\mathrm{Im}}(S)=U$, כלומר $S$ על.
 :::
