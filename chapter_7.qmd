@@ -933,112 +933,6 @@ $$
     \end{aligned}$$
 
 :::
-::: example
-יהיו $T,S:\mathbb{R}^2\to\mathbb{R}^2$ ה"ל המקיימות את הנתונים הבאים: $$\begin{alignedat}{2}
-T\begin{pmatrix}1\\1\end{pmatrix}  &= \begin{pmatrix}2\\3\end{pmatrix},\quad &
-T\begin{pmatrix}1\\-1\end{pmatrix} &= \begin{pmatrix}3\\-1\end{pmatrix} \\
-S\begin{pmatrix}3\\1\end{pmatrix}  &= \begin{pmatrix}2\\2\end{pmatrix},\quad &
-S\begin{pmatrix}1\\3\end{pmatrix} &= \begin{pmatrix}0\\4\end{pmatrix}
-\end{alignedat}$$ניתן למצוא נוסחאות ל- $S,T$ ולחשב את $S\circ T$, אך הפעם נסתפק במטריצה מייצגת לפי בסיסים סדורים שמופיעים באופן טבעי בנתונים. נסמן:$$B=\left\{\begin{pmatrix}1\\1\end{pmatrix},\begin{pmatrix}1\\-1\end{pmatrix}\right\},\quad C=\left\{\begin{pmatrix}3\\1\end{pmatrix},\begin{pmatrix}1\\3\end{pmatrix}\right\}, \quad D=\left\{\begin{pmatrix}2\\-1\end{pmatrix},\begin{pmatrix}1\\2\end{pmatrix}\right\}$$בחרנו את $B,C$ בהתאם לוקטורי הקלט של הנתונים, ואילו $D$ הוא בחירה שרירותית לצורך הדוגמה (בדרך כלל, אם לא נדרש לעבוד עם בסיס מסוים, עדיף לבחור בסיס סטנדרטי). כעת נחשב את המטריצות המייצגות $[S]_D^C,[T]_C^B$. תחילה:$$[T]_C^B=\begin{pmatrix}
-\begin{array}{c}
-|\\[-0.4ex]
-\left[T\begin{pmatrix}1\\1\end{pmatrix}\right]_C\\[-0.4ex]
-|
-\end{array}
-&
-\begin{array}{c}
-|\\[-0.4ex]
-\left[T\begin{pmatrix}1\\-1\end{pmatrix}\right]_C\\[-0.4ex]
-|
-\end{array}
-\end{pmatrix}=\begin{pmatrix}
-\begin{array}{c}
-|\\[-0.4ex]
-\left[\begin{pmatrix}2\\3\end{pmatrix}\right]_C\\[-0.4ex]
-|
-\end{array}
-&
-\begin{array}{c}
-|\\[-0.4ex]
-\left[\begin{pmatrix}3\\-1\end{pmatrix}\right]_C\\[-0.4ex]
-|
-\end{array}
-\end{pmatrix}$$ נחשב את וקטורי הקוארדינטות ע"י דירוג המטריצה המורחבת: 
-$$\left(
-\begin{array}{cc|c|c}
-3 & 1 & 2 & 3 \\
-1 & 3 & 3 & -1
-\end{array}
-\right)$$
-
-לאחר דירוג קנוני נקבל את המטריצה הבאה: 
-$$\left(
-\begin{array}{cc|c|c}
-1 & 0 & \frac{3}{8} & \frac{5}{4} \\
-0 & 1 & \frac{7}{8} & -\frac{3}{4}
-\end{array}
-\right)$$
-
-ולכן: $$[T]_C^B=\begin{pmatrix}
-\frac{3}{8} & \frac{5}{4} \\
-\frac{7}{8} & -\frac{3}{4}
-\end{pmatrix}$$
-
-נעבור למטריצה המייצגת הבאה ונקבל $$[S]_D^C=\begin{pmatrix}
-\begin{array}{c}
-|\\[-0.4ex]
-\left[S\begin{pmatrix}3\\1\end{pmatrix}\right]_D\\[-0.4ex]
-|
-\end{array}
-&
-\begin{array}{c}
-|\\[-0.4ex]
-\left[S\begin{pmatrix}1\\3\end{pmatrix}\right]_D\\[-0.4ex]
-|
-\end{array}
-\end{pmatrix}=\begin{pmatrix}
-\begin{array}{c}
-|\\[-0.4ex]
-\left[\begin{pmatrix}2\\2\end{pmatrix}\right]_D\\[-0.4ex]
-|
-\end{array}
-&
-\begin{array}{c}
-|\\[-0.4ex]
-\left[\begin{pmatrix}0\\4\end{pmatrix}\right]_D\\[-0.4ex]
-|
-\end{array}
-\end{pmatrix}$$ שוב נחשב את וקטורי הקוארדינטות ע"י דירוג מטריצה מורחבת: 
-$$\left(
-\begin{array}{cc|c|c}
-2 & 1 & 2 & 0 \\
--1 & 2 & 2 & 4
-\end{array}
-\right)$$
-
-צורתה המדורגת קנונית היא: 
-$$\left(
-\begin{array}{cc|c|c}
-1 & 0 & \frac{2}{5} & -\frac{4}{5} \\
-0 & 1 & \frac{6}{5} & \frac{8}{5}
-\end{array}
-\right)$$
-
-מכאן: $$[S]_D^C=\begin{pmatrix}
-\frac{2}{5} & -\frac{4}{5} \\
-\frac{6}{5} & \frac{8}{5}
-\end{pmatrix}$$ לבסוף, לפי טענה -@prp-rep-matrix נובע כי: 
-$$[S\circ T]_D^B=[S]_D^C[T]_C^B=\begin{pmatrix}
-\frac{2}{5} & -\frac{4}{5} \\
-\frac{6}{5} & \frac{8}{5}
-\end{pmatrix}\begin{pmatrix}
-\frac{3}{8} & \frac{5}{4} \\
-\frac{7}{8} & -\frac{3}{4}
-\end{pmatrix}=\begin{pmatrix}
--\frac{11}{20} & \frac{11}{10} \\
-\frac{37}{20} & \frac{3}{10}
-\end{pmatrix}$$
-:::
 
 ::: exercise
 יהיו $T,S:V\to W$ ה\"ל, ויהיו $B,C$ בסיסים סדורים ל- $V,W$ בהתאמה. אז:
@@ -1783,4 +1677,111 @@ $$.[S\circ T]_D^B=[S]_D^C[T]_C^B$$
     &=[(S\circ T)]_D^B
     \end{aligned}$$
 
+:::
+
+::: example
+יהיו $T,S:\mathbb{R}^2\to\mathbb{R}^2$ ה"ל המקיימות את הנתונים הבאים: $$\begin{alignedat}{2}
+T\begin{pmatrix}1\\1\end{pmatrix}  &= \begin{pmatrix}2\\3\end{pmatrix},\quad &
+T\begin{pmatrix}1\\-1\end{pmatrix} &= \begin{pmatrix}3\\-1\end{pmatrix} \\
+S\begin{pmatrix}3\\1\end{pmatrix}  &= \begin{pmatrix}2\\2\end{pmatrix},\quad &
+S\begin{pmatrix}1\\3\end{pmatrix} &= \begin{pmatrix}0\\4\end{pmatrix}
+\end{alignedat}$$ניתן למצוא נוסחאות ל- $S,T$ ולחשב את $S\circ T$, אך הפעם נסתפק במטריצה מייצגת לפי בסיסים סדורים שמופיעים באופן טבעי בנתונים. נסמן:$$B=\left\{\begin{pmatrix}1\\1\end{pmatrix},\begin{pmatrix}1\\-1\end{pmatrix}\right\},\quad C=\left\{\begin{pmatrix}3\\1\end{pmatrix},\begin{pmatrix}1\\3\end{pmatrix}\right\}, \quad D=\left\{\begin{pmatrix}2\\-1\end{pmatrix},\begin{pmatrix}1\\2\end{pmatrix}\right\}$$בחרנו את $B,C$ בהתאם לוקטורי הקלט של הנתונים, ואילו $D$ הוא בחירה שרירותית לצורך הדוגמה (בדרך כלל, אם לא נדרש לעבוד עם בסיס מסוים, עדיף לבחור בסיס סטנדרטי). כעת נחשב את המטריצות המייצגות $[S]_D^C,[T]_C^B$. תחילה:$$[T]_C^B=\begin{pmatrix}
+\begin{array}{c}
+|\\[-0.4ex]
+\left[T\begin{pmatrix}1\\1\end{pmatrix}\right]_C\\[-0.4ex]
+|
+\end{array}
+&
+\begin{array}{c}
+|\\[-0.4ex]
+\left[T\begin{pmatrix}1\\-1\end{pmatrix}\right]_C\\[-0.4ex]
+|
+\end{array}
+\end{pmatrix}=\begin{pmatrix}
+\begin{array}{c}
+|\\[-0.4ex]
+\left[\begin{pmatrix}2\\3\end{pmatrix}\right]_C\\[-0.4ex]
+|
+\end{array}
+&
+\begin{array}{c}
+|\\[-0.4ex]
+\left[\begin{pmatrix}3\\-1\end{pmatrix}\right]_C\\[-0.4ex]
+|
+\end{array}
+\end{pmatrix}$$ נחשב את וקטורי הקוארדינטות ע"י דירוג המטריצה המורחבת: 
+$$\left(
+\begin{array}{cc|c|c}
+3 & 1 & 2 & 3 \\
+1 & 3 & 3 & -1
+\end{array}
+\right)$$
+
+לאחר דירוג קנוני נקבל את המטריצה הבאה: 
+$$\left(
+\begin{array}{cc|c|c}
+1 & 0 & \frac{3}{8} & \frac{5}{4} \\
+0 & 1 & \frac{7}{8} & -\frac{3}{4}
+\end{array}
+\right)$$
+
+ולכן: $$[T]_C^B=\begin{pmatrix}
+\frac{3}{8} & \frac{5}{4} \\
+\frac{7}{8} & -\frac{3}{4}
+\end{pmatrix}$$
+
+נעבור למטריצה המייצגת הבאה ונקבל $$[S]_D^C=\begin{pmatrix}
+\begin{array}{c}
+|\\[-0.4ex]
+\left[S\begin{pmatrix}3\\1\end{pmatrix}\right]_D\\[-0.4ex]
+|
+\end{array}
+&
+\begin{array}{c}
+|\\[-0.4ex]
+\left[S\begin{pmatrix}1\\3\end{pmatrix}\right]_D\\[-0.4ex]
+|
+\end{array}
+\end{pmatrix}=\begin{pmatrix}
+\begin{array}{c}
+|\\[-0.4ex]
+\left[\begin{pmatrix}2\\2\end{pmatrix}\right]_D\\[-0.4ex]
+|
+\end{array}
+&
+\begin{array}{c}
+|\\[-0.4ex]
+\left[\begin{pmatrix}0\\4\end{pmatrix}\right]_D\\[-0.4ex]
+|
+\end{array}
+\end{pmatrix}$$ שוב נחשב את וקטורי הקוארדינטות ע"י דירוג מטריצה מורחבת: 
+$$\left(
+\begin{array}{cc|c|c}
+2 & 1 & 2 & 0 \\
+-1 & 2 & 2 & 4
+\end{array}
+\right)$$
+
+צורתה המדורגת קנונית היא: 
+$$\left(
+\begin{array}{cc|c|c}
+1 & 0 & \frac{2}{5} & -\frac{4}{5} \\
+0 & 1 & \frac{6}{5} & \frac{8}{5}
+\end{array}
+\right)$$
+
+מכאן: $$[S]_D^C=\begin{pmatrix}
+\frac{2}{5} & -\frac{4}{5} \\
+\frac{6}{5} & \frac{8}{5}
+\end{pmatrix}$$ לבסוף, לפי טענה -@prp-rep-matrix נובע כי: 
+$$[S\circ T]_D^B=[S]_D^C[T]_C^B=\begin{pmatrix}
+\frac{2}{5} & -\frac{4}{5} \\
+\frac{6}{5} & \frac{8}{5}
+\end{pmatrix}\begin{pmatrix}
+\frac{3}{8} & \frac{5}{4} \\
+\frac{7}{8} & -\frac{3}{4}
+\end{pmatrix}=\begin{pmatrix}
+-\frac{11}{20} & \frac{11}{10} \\
+\frac{37}{20} & \frac{3}{10}
+\end{pmatrix}$$
 :::
