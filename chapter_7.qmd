@@ -900,16 +900,13 @@ $$
 נשאלת השאלה: מהו השימוש של מטריצה מייצגת? במובן הבסיסי ביותר, זוהי דרך לחשוב על העתקה לינארית כעל כפל במטריצה, שזו פעולה שכבר התרגלנו אליה. הטענה הבאה תבהיר את הכוונה המדויקת.
 
 ::: {.proposition #prp-rep-matrix}
-*יהיו $T:V\to W$, $S:W\to U$ ה\"ל, ויהיו $B,C,D$ בסיסים סדורים ל- $V,W,U$ בהתאמה. אז:*
+*יהיו $T:V\to W$, $S:W\to U$ ה\"ל, ויהיו $B,C,D$ בסיסים סדורים ל- $V,W,U$ בהתאמה. אז לכל
+ $v\in V$ מתקיים $$.[T(v)]_C=[T]_C^B[v]_B$$*
 
-א.  *לכל $v\in V$ מתקיים $$.[T(v)]_C=[T]_C^B[v]_B$$*
-
-ב.  *$$[S\circ T]_D^B=[S]_D^C[T]_C^B$$*
 :::
-::: proof
- 
 
-א.  נסמן $B=\Set{v_1,...,v_n}$. לכל $v\in V$ קיימים סקלרים יחידים $\alpha_1,...,\alpha_n\in\mathbb{F}$ כך ש- $$,v=\alpha_1 v_1+...+\alpha_n v_n$$ ובהתאם מתקיים $$.[v]_B=\begin{pmatrix}\alpha_1\\\vdots\\\alpha_n\end{pmatrix}$$ לכן, מהלינאריות של $T$ וגם של קוארדינטות נובע כי $$\begin{aligned}
+::: proof
+נסמן $B=\Set{v_1,...,v_n}$. לכל $v\in V$ קיימים סקלרים יחידים $\alpha_1,...,\alpha_n\in\mathbb{F}$ כך ש- $$,v=\alpha_1 v_1+...+\alpha_n v_n$$ ובהתאם מתקיים $$.[v]_B=\begin{pmatrix}\alpha_1\\\vdots\\\alpha_n\end{pmatrix}$$ לכן, מהלינאריות של $T$ וגם של קוארדינטות נובע כי $$\begin{aligned}
     [T(v)]_C&=[\alpha_1T(v_1)+...+\alpha_nT(v_n)]_C=\alpha_1[T(v_1)]_C+...+\alpha_n[T(v_n)]_C \\
     &=\begin{pmatrix}
     \begin{array}{c}
@@ -933,73 +930,6 @@ $$
     \end{array}
     \end{pmatrix}
     \begin{pmatrix}\alpha_1\\\vdots\\\alpha_n\end{pmatrix}=[T]_C^B[v]_B
-    \end{aligned}$$
-
-ב.  תחילה נבצע את כפל המטריצות בהתאם לעמודות של המטריצה הימנית במכפלה, ואחר כך נשתמש בסעיף הקודם: $$\begin{aligned}
-    [S]_D^C[T]_C^B&=[S]_D^C\begin{pmatrix}
-    \begin{array}{c}
-    |\\[-0.4ex]
-    [T(v_1)]_C\\[-0.4ex]
-    |
-    \end{array}
-    &
-    \begin{array}{c}
-    |\\[-0.4ex]
-    [T(v_2)]_C\\[-0.4ex]
-    |
-    \end{array}
-    &
-    \cdots
-    &
-    \begin{array}{c}
-    |\\[-0.4ex]
-    [T(v_n)]_C\\[-0.4ex]
-    |
-    \end{array}
-    \end{pmatrix}\\
-    &=\begin{pmatrix}
-    \begin{array}{c}
-    |\\[-0.4ex]
-    [S]_D^C[T(v_1)]_C\\[-0.4ex]
-    |
-    \end{array}
-    &
-    \begin{array}{c}
-    |\\[-0.4ex]
-    [S]_D^C[T(v_2)]_C\\[-0.4ex]
-    |
-    \end{array}
-    &
-    \cdots
-    &
-    \begin{array}{c}
-    |\\[-0.4ex]
-    [S]_D^C[T(v_n)]_C\\[-0.4ex]
-    |
-    \end{array}
-    \end{pmatrix} \\
-    &=\begin{pmatrix}
-    \begin{array}{c}
-    |\\[-0.4ex]
-    [(S\circ T)(v_1)]_D\\[-0.4ex]
-    |
-    \end{array}
-    &
-    \begin{array}{c}
-    |\\[-0.4ex]
-    [(S\circ T)(v_2)]_D\\[-0.4ex]
-    |
-    \end{array}
-    &
-    \cdots
-    &
-    \begin{array}{c}
-    |\\[-0.4ex]
-    [(S\circ T)(v_n)]_D\\[-0.4ex]
-    |
-    \end{array}
-    \end{pmatrix}\\
-    &=[(S\circ T)]_D^B
     \end{aligned}$$
 
 :::
@@ -1778,4 +1708,79 @@ $S_A$ אינה חח״ע: נתון כי $A$ אינה הפיכה, ולכן קיי�
 ג.  נניח כי $S\circ T$ חח״ע. לפי טענה -@prp-injective מתקיים $\mathop{\mathrm{Ker}}(S\circ T)=\Set{0_V}$, ולפי סעיף א' נובע כי $$.\Set{0_V}\subseteq \mathop{\mathrm{Ker}}(T)\subseteq \mathop{\mathrm{Ker}}(S\circ T)=\Set{0_V}$$ מכאן $\mathop{\mathrm{Ker}}(T)=\Set{0_V}$, ושוב לפי הטענה (בכיוון ההפוך שלה) נובע כי $T$ חח״ע.
 
 ד.  נניח כי $S\circ T$ על, כלומר $\mathop{\mathrm{Im}}(S\circ T)=U$. לפי סעיף ב' נובע כי $$.U=\mathop{\mathrm{Im}}(S\circ T)\subseteq \mathop{\mathrm{Im}}(S)=U$$ לכן $\mathop{\mathrm{Im}}(S)=U$, כלומר $S$ על.
+:::
+
+::: {.proposition #prp-rep-matrix}
+*יהיו $T:V\to W$, $S:W\to U$ ה\"ל, ויהיו $B,C,D$ בסיסים סדורים ל- $V,W,U$ בהתאמה. אז מתקיים
+$$.[S\circ T]_D^B=[S]_D^C[T]_C^B$$
+
+::: proof
+ 
+ב.  תחילה נבצע את כפל המטריצות בהתאם לעמודות של המטריצה הימנית במכפלה, ואחר כך נשתמש בסעיף הקודם: $$\begin{aligned}
+    [S]_D^C[T]_C^B&=[S]_D^C\begin{pmatrix}
+    \begin{array}{c}
+    |\\[-0.4ex]
+    [T(v_1)]_C\\[-0.4ex]
+    |
+    \end{array}
+    &
+    \begin{array}{c}
+    |\\[-0.4ex]
+    [T(v_2)]_C\\[-0.4ex]
+    |
+    \end{array}
+    &
+    \cdots
+    &
+    \begin{array}{c}
+    |\\[-0.4ex]
+    [T(v_n)]_C\\[-0.4ex]
+    |
+    \end{array}
+    \end{pmatrix}\\
+    &=\begin{pmatrix}
+    \begin{array}{c}
+    |\\[-0.4ex]
+    [S]_D^C[T(v_1)]_C\\[-0.4ex]
+    |
+    \end{array}
+    &
+    \begin{array}{c}
+    |\\[-0.4ex]
+    [S]_D^C[T(v_2)]_C\\[-0.4ex]
+    |
+    \end{array}
+    &
+    \cdots
+    &
+    \begin{array}{c}
+    |\\[-0.4ex]
+    [S]_D^C[T(v_n)]_C\\[-0.4ex]
+    |
+    \end{array}
+    \end{pmatrix} \\
+    &=\begin{pmatrix}
+    \begin{array}{c}
+    |\\[-0.4ex]
+    [(S\circ T)(v_1)]_D\\[-0.4ex]
+    |
+    \end{array}
+    &
+    \begin{array}{c}
+    |\\[-0.4ex]
+    [(S\circ T)(v_2)]_D\\[-0.4ex]
+    |
+    \end{array}
+    &
+    \cdots
+    &
+    \begin{array}{c}
+    |\\[-0.4ex]
+    [(S\circ T)(v_n)]_D\\[-0.4ex]
+    |
+    \end{array}
+    \end{pmatrix}\\
+    &=[(S\circ T)]_D^B
+    \end{aligned}$$
+
 :::
