@@ -1209,23 +1209,19 @@ $$[I]_B^E=\begin{pmatrix}
 ::: {.proposition #prp-rep-inverse}
 *יהי $V$ מ\"ו מעל $\mathbb{F}$, ויהיו $B,C$ בסיסים סדורים ל- $V$. אז $[I]_C^B,[I]_B^C$ הפיכות ומתקיים $$.([I]_C^B)^{-1}=[I]_B^C$$*
 :::
-::: proof
-נניח כי $\dim(V)=n$. לפי טענה -@prp-rep-matrix מתקיים $$.[I]_B^C[I]_C^B=[\mathrm{Id}_{V}]_{B}^{C}[\mathrm{Id}_{V}]_{C}^{B}=[\mathrm{Id}_{V}\circ\mathrm{Id}_V]_{B}^{B}=[\mathrm{Id}_{V}]_{B}^{B}=I_n$$ לכן, שתי המטריצות הפיכות ומתקיים $$.([I]_C^B)^{-1}=[I]_B^C$$
-:::
+
 ::: remark
 בפרט, כאשר אחד הבסיסים הוא סטנדרטי (למשל $C=E$) קל לקבל את $[I]_E^B$ בלי דירוג, ואז נחשב את המטריצה ההופכית ונקבל $$.[I]_B^E=([I]_E^B)^{-1}$$
 :::
+
+ההוכחה חורגת מהקורס כי היא קשורה למושג שנקרא הרכבה, שמופיע בהעשרה בסוף הפרק (לסקרנים). גם ההוכחה של הטענה הבאה תידחה להעשרה.
+
 מה הקשר בין מטריצות מייצגות של אותה העתקה לינארית? לשם כך נועדו מטריצות המעבר.
 
 ::: {.proposition #prp-rep-transition}
 *תהי $T:V\to W$ ה\"ל. יהיו $B_1,B_2$ בסיסים סדורים ל- $V$, ויהיו $C_1,C_2$ בסיסים סדורים ל- $W$. אז מתקיים $$.[T]_{C_2}^{B_2}=[I]_{C_2}^{C_1}[T]_{C_1}^{B_1}[I]_{B_1}^{B_2}$$*
 :::
-::: proof
-לפי טענה -@prp-rep-matrix מתקיים: $$\begin{aligned}
-[T]_{C_2}^{B_2}&=[(\mathrm{Id}_{W}\circ T)\circ \mathrm{Id}_{V}]_{C_2}^{B_2}=[\mathrm{Id}_{W}\circ T]_{C_2}^{B_1}[\mathrm{Id}_{V}]_{B_1}^{B_2} \\
-&=[\mathrm{Id}_{W}]_{C_2}^{C_1}[T]_{C_1}^{B_1}[\mathrm{Id}_{V}]_{B_1}^{B_2}=[I]_{C_2}^{C_1}[T]_{C_1}^{B_1}[I]_{B_1}^{B_2}
-\end{aligned}$$
-:::
+
 כמסקנה, נקבל מקרה פרטי שיהיה רלוונטי במיוחד בפרק הבא:
 
 ::: {.corollary #cor-rep-similar}
@@ -1784,4 +1780,17 @@ $$[S\circ T]_D^B=[S]_D^C[T]_C^B=\begin{pmatrix}
 -\frac{11}{20} & \frac{11}{10} \\
 \frac{37}{20} & \frac{3}{10}
 \end{pmatrix}$$
+:::
+
+נחזור ל-@prp-rep-inverse ונוכיח אותה:
+::: proof
+נניח כי $\dim(V)=n$. לפי טענה -@prp-rep-matrix מתקיים $$.[I]_B^C[I]_C^B=[\mathrm{Id}_{V}]_{B}^{C}[\mathrm{Id}_{V}]_{C}^{B}=[\mathrm{Id}_{V}\circ\mathrm{Id}_V]_{B}^{B}=[\mathrm{Id}_{V}]_{B}^{B}=I_n$$ לכן, שתי המטריצות הפיכות ומתקיים $$.([I]_C^B)^{-1}=[I]_B^C$$
+:::
+
+באופן דומה, נחזור ל-@prp-rep-transition ונוכיח גם אותה:
+::: proof
+לפי טענה -@prp-rep-matrix מתקיים: $$\begin{aligned}
+[T]_{C_2}^{B_2}&=[(\mathrm{Id}_{W}\circ T)\circ \mathrm{Id}_{V}]_{C_2}^{B_2}=[\mathrm{Id}_{W}\circ T]_{C_2}^{B_1}[\mathrm{Id}_{V}]_{B_1}^{B_2} \\
+&=[\mathrm{Id}_{W}]_{C_2}^{C_1}[T]_{C_1}^{B_1}[\mathrm{Id}_{V}]_{B_1}^{B_2}=[I]_{C_2}^{C_1}[T]_{C_1}^{B_1}[I]_{B_1}^{B_2}
+\end{aligned}$$
 :::
