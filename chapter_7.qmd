@@ -1783,11 +1783,13 @@ $$[S\circ T]_D^B=[S]_D^C[T]_C^B=\begin{pmatrix}
 :::
 
 נחזור ל-@prp-rep-inverse ונוכיח אותה:
+
 ::: proof
 נניח כי $\dim(V)=n$. לפי טענה -@prp-rep-matrix מתקיים $$.[I]_B^C[I]_C^B=[\mathrm{Id}_{V}]_{B}^{C}[\mathrm{Id}_{V}]_{C}^{B}=[\mathrm{Id}_{V}\circ\mathrm{Id}_V]_{B}^{B}=[\mathrm{Id}_{V}]_{B}^{B}=I_n$$ לכן, שתי המטריצות הפיכות ומתקיים $$.([I]_C^B)^{-1}=[I]_B^C$$
 :::
 
 באופן דומה, נחזור ל-@prp-rep-transition ונוכיח גם אותה:
+
 ::: proof
 לפי טענה -@prp-rep-matrix מתקיים: $$\begin{aligned}
 [T]_{C_2}^{B_2}&=[(\mathrm{Id}_{W}\circ T)\circ \mathrm{Id}_{V}]_{C_2}^{B_2}=[\mathrm{Id}_{W}\circ T]_{C_2}^{B_1}[\mathrm{Id}_{V}]_{B_1}^{B_2} \\
