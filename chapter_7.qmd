@@ -1763,10 +1763,10 @@ $$\left(
 \end{array}
 \right)$$
 
-מכאן: $$[S]_D^C=\begin{pmatrix}
+מכאן מתקיים $$.[S]_D^C=\begin{pmatrix}
 \frac{2}{5} & -\frac{4}{5} \\
 \frac{6}{5} & \frac{8}{5}
-\end{pmatrix}$$ לבסוף, לפי טענה -@prp-homeo-rep נובע כי: 
+\end{pmatrix}$$ לבסוף, לפי טענה -@prp-homeo-rep נובע כי 
 $$.[S\circ T]_D^B=[S]_D^C[T]_C^B=\begin{pmatrix}
 \frac{2}{5} & -\frac{4}{5} \\
 \frac{6}{5} & \frac{8}{5}
