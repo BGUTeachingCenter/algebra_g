@@ -222,21 +222,20 @@ H_2&=\Set{(x,y,z)\in\mathbb{R}^3|a_2x+b_2y+c_2z=0}
  מתקיים $$.H_1\cap H_2=\Set{(x,y,z)\in\mathbb{R}^3|a_1x+b_1y+c_1z=0,a_2x+b_2y+c_2z=0}$$ גם כאן אין אפשרות שהמישורים מקבילים. אם הם נחתכים, אז החיתוך הוא ישר כלשהו $L$ שעובר דרך הראשית. בנוסף, מתקיים $$.H_1+H_2=\mathbb{R}^3$$
  אם הם מתלכדים, אז $$.H_1\cap H_2=H_1=H_2=H_1+H_2$$
 
- ג. נסתכל על ישרים $L$ ומישור $H$ ב- $\mathbb{R}^3$ שעוברים דרך הראשית ונתונים ע\"י:
-$$\begin{aligned}
-L_1&=\mathop{\mathrm{Span}}(v_1) \\
-L_2&=\mathop{\mathrm{Span}}(v_2)
-\end{aligned}$$
- אם $v_1\notin L_2$, אז הישרים נחתכים בראשית, כלומר $L\cap H=\Set{(0,0,0)}$. בנוסף, הסכום הוא מישור ומתקיים $L_1+L_2=\mathop{\mathrm{Span}}(v_1,v_2)$.
- אם $v_2\in H$, אז הישרים מתלכדים ומתקיים $L\cap H=L_1=L_2=L_1+L_2$.
+ ג. נסתכל על ישרים $L$ ומישור $H$ ב- $\mathbb{R}^3$ שעוברים דרך הראשית ונתונים ע\"י
+$$.L_1&=\mathop{\mathrm{Span}}(v_1),\quad L_2&=\mathop{\mathrm{Span}}(v_2)$$
+ אם $v_1\notin L_2$, אז הישרים נחתכים בראשית, כלומר $L_1\cap L_2=\Set{(0,0,0)}$. בנוסף, הסכום הוא מישור ומתקיים $L_1+L_2=\mathop{\mathrm{Span}}(v_1,v_2)$.
+
+ אם $v_2\in H$, אז הישרים מתלכדים ומתקיים $L\cap L_2=L_1=L_2=L_1+L_2$.
 
 ד. נסתכל על ישר $L$ ומישור $H$ ב- $\mathbb{R}^3$ שעוברים דרך הראשית ונתונים ע\"י:
 $$\begin{aligned}
 L&=\mathop{\mathrm{Span}}(v) \\
 H&=\Set{(x,y,z)\in\mathbb{R}^3|a_2x+b_2y+c_2z=0}
 \end{aligned}$$
- אם $v\notin H$, אז הישר $L$ אינו מוכל במישור $H$, והחיתוך הוא הראשית בלבד, כלומר $L\cap H=\Set{(0,0,0)}$. בנוסף, מתקיים $L+H=\mathbb{R^3}$.
- אם $v\in H$ הישר $L$ מוכל במישור $H$, אז מתקיים $L\cap H=L$ וגם $L+H=H$.
+ אם $v\notin H$, אז הישר $L$ אינו מוכל במישור $H$ והחיתוך הוא הראשית בלבד, כלומר $L\cap H=\Set{(0,0,0)}$. בנוסף, מתקיים $L+H=\mathbb{R^3}$.
+
+ אם $v\in H$, אז הישר $L$ מוכל במישור $H$ ומתקיים $L\cap H=L$ וגם $L+H=H$.
 
 ::: {#fig:IntersectionSum .figure}
 ![](simulations/IntersectionSum.html?embed=1){width=720 height=720}
