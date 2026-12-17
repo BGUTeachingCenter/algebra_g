@@ -119,9 +119,9 @@ $$
 .\left\{(0,0,\frac{d}{c})+s(1,0,-\frac{a}{c})+t(0,1,-\frac{b}{c})\mid s,t\in\mathbb R\right\}
 $$
 
-כאשר $d=0$, נקודת ההתחלה היא הראשית, ולכן המישור עובר בראשית וקבוצת הפתרונות היא
+כאשר $d=0$, נקודת ההתחלה היא הראשית, ולכן המישור עובר בראשית וניתן להציג אותו כפרישה של שני וקטורים בת"ל:
 
-$$.\mathop{\mathrm{Span}}\left(\begin{pmatrix}1\\0\\-\frac{a}{c}\end{pmatrix},\begin{pmatrix}0\\1\\-\frac{b}{c}\end{pmatrix}\right)$$
+$$\mathop{\mathrm{Span}}\left((1,0,-\frac{a}{c}),(0,1,-\frac{b}{c})\right)$$
 
 ## פרישה ותלות לינארית במישור ובמרחב
 
