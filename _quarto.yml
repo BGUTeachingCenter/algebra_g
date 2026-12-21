@@ -80,6 +80,7 @@ format:
     include-before-body:
       - math-macros.html
     include-after-body:
+      - library-bar.html
       - tracking.html
       - report-typo.html
       

@@ -1,0 +1,23 @@
+<!-- פס הספרייה הדיגיטלית — משותף לכל ספרי הספרייה. לא לשנות בספר בודד: שינוי = בכל הספרים. -->
+<style>
+.lib-bar{position:sticky;top:0;z-index:1030;display:flex;align-items:center;gap:.55rem;direction:rtl;
+  padding:.45rem 1.2rem;background:#fff;border-bottom:1px solid #e5e7eb;
+  font-family:"Assistant","Segoe UI",Arial,sans-serif;font-size:.85rem;line-height:1.4;color:#6b7280}
+.lib-bar a{color:#6b7280;text-decoration:none}
+.lib-bar a:hover{color:#1f2937;text-decoration:underline}
+.lib-bar .lib-dot{flex:none;width:.55rem;height:.55rem;border-radius:50%;background:#f28c00}
+.lib-bar .lib-name{font-weight:700;color:#1f2937}
+.lib-bar .lib-back{margin-inline-start:auto;white-space:nowrap}
+@media (max-width:767px){.lib-bar{padding:.4rem 16px}.lib-bar .lib-sub{display:none}}
+@media print{.lib-bar{display:none}}
+</style>
+<script>
+document.addEventListener('DOMContentLoaded',function(){
+  if(document.querySelector('.lib-bar'))return;
+  var url='https://teachingcenter.bgu.ac.il/library/';
+  var bar=document.createElement('div');bar.className='lib-bar';bar.setAttribute('role','navigation');bar.setAttribute('aria-label','הספרייה הדיגיטלית');
+  bar.innerHTML='<span class="lib-dot" aria-hidden="true"></span><a class="lib-name" href="'+url+'">הספרייה הדיגיטלית</a>'+
+    '<span class="lib-sub">· אוניברסיטת בן-גוריון בנגב</span><a class="lib-back" href="'+url+'">← לכל הספרים</a>';
+  document.body.insertBefore(bar,document.body.firstChild);
+});
+</script>
