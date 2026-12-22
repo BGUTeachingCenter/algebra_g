@@ -291,6 +291,7 @@ $$
 
 ::: {#fig-Eigen .figure}
 ![](simulations/Eigen.html?embed=1){width=800 height=800}
+<figcaption>כל ו"ע נמתח או מכווץ בהתאם לע"ע המתאים</figcaption>
 :::
 
 :::
