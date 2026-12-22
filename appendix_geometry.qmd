@@ -291,7 +291,6 @@ $$
 
 ::: {#fig-Eigen .figure}
 ![](simulations/Eigen.html?embed=1){width=800 height=800}
-<figcaption>יש בדיוק שני וקטורים עצמיים בחצי העליון של מעגל היחידה</figcaption>
 :::
 
 :::
