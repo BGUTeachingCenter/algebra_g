@@ -1397,7 +1397,7 @@ $$
 כנדרש.
 :::
 
-::: exercise 
+::: exercise
 תהי $A\in M_{n\times n}(\mathbb{F})$. נגדיר ה"ל $S_A:\mathbb{M}_{n\times n}(\mathbb{F})\to\mathbb{M}_{n\times n}(\mathbb{F})$ ע"י $$.S_A(B)=AB$$ הוכיחו כי היא איזומורפיזם אם ורק אם $A$ הפיכה.
 :::
 ::: {.callout-note collapse="true" title="פתרון"}
