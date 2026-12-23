@@ -1481,7 +1481,7 @@ $S_A$ אינה חח״ע: נתון כי $A$ אינה הפיכה, ולכן קיי�
 
 ## העשרה: הרכבה של העתקות לינאריות
 
-בינתיים, נגדיר עוד פעולה שמוכרת מעולם הפונקציות:
+כדי להבין יותר לעומק את הקשר בין העתקות לינאריות למטריצות (בפרט בהקשר של מטריצות מעבר בין בסיסים), נגדיר פעולה נוספת שאמורה להיות מוכרת מעולם הפונקציות.
 
 ::: definition
 יהיו $T:V\to W$ ו- $S:W\to U$ העתקות לינאריות. אז ההרכבה $S\circ T:V\to U$ מוגדרת ע\"י $$.(S\circ T)(v)=S(T(v))$$
@@ -1650,114 +1650,7 @@ $$.[S\circ T]_D^B=[S]_D^C[T]_C^B$$
 
 :::
 
-::: example
-יהיו $T,S:\mathbb{R}^2\to\mathbb{R}^2$ ה"ל המקיימות את הנתונים הבאים: $$\begin{alignedat}{2}
-T\begin{pmatrix}1\\1\end{pmatrix}  &= \begin{pmatrix}2\\3\end{pmatrix},\quad &
-T\begin{pmatrix}1\\-1\end{pmatrix} &= \begin{pmatrix}3\\-1\end{pmatrix} \\
-S\begin{pmatrix}3\\1\end{pmatrix}  &= \begin{pmatrix}2\\2\end{pmatrix},\quad &
-S\begin{pmatrix}1\\3\end{pmatrix} &= \begin{pmatrix}0\\4\end{pmatrix}
-\end{alignedat}$$ניתן למצוא נוסחאות ל- $S,T$ ולחשב את $S\circ T$, אך הפעם נסתפק במטריצה מייצגת לפי בסיסים סדורים שמופיעים באופן טבעי בנתונים. נסמן$$.B=\left\{\begin{pmatrix}1\\1\end{pmatrix},\begin{pmatrix}1\\-1\end{pmatrix}\right\},\quad C=\left\{\begin{pmatrix}3\\1\end{pmatrix},\begin{pmatrix}1\\3\end{pmatrix}\right\}, \quad D=\left\{\begin{pmatrix}2\\-1\end{pmatrix},\begin{pmatrix}1\\2\end{pmatrix}\right\}$$בחרנו את $B,C$ בהתאם לוקטורי הקלט של הנתונים, ואילו $D$ הוא בחירה שרירותית לצורך הדוגמה (בדרך כלל, אם לא נדרש לעבוד עם בסיס מסוים, עדיף לבחור בסיס סטנדרטי). כעת נחשב את המטריצות המייצגות $[S]_D^C,[T]_C^B$. תחילה:$$[T]_C^B=\begin{pmatrix}
-\begin{array}{c}
-|\\[-0.4ex]
-\left[T\begin{pmatrix}1\\1\end{pmatrix}\right]_C\\[-0.4ex]
-|
-\end{array}
-&
-\begin{array}{c}
-|\\[-0.4ex]
-\left[T\begin{pmatrix}1\\-1\end{pmatrix}\right]_C\\[-0.4ex]
-|
-\end{array}
-\end{pmatrix}=\begin{pmatrix}
-\begin{array}{c}
-|\\[-0.4ex]
-\left[\begin{pmatrix}2\\3\end{pmatrix}\right]_C\\[-0.4ex]
-|
-\end{array}
-&
-\begin{array}{c}
-|\\[-0.4ex]
-\left[\begin{pmatrix}3\\-1\end{pmatrix}\right]_C\\[-0.4ex]
-|
-\end{array}
-\end{pmatrix}$$ נחשב את וקטורי הקוארדינטות ע"י דירוג המטריצה המורחבת: 
-$$\left(
-\begin{array}{cc|c|c}
-3 & 1 & 2 & 3 \\
-1 & 3 & 3 & -1
-\end{array}
-\right)$$
-
-לאחר דירוג קנוני נקבל את המטריצה הבאה: 
-$$\left(
-\begin{array}{cc|c|c}
-1 & 0 & \frac{3}{8} & \frac{5}{4} \\
-0 & 1 & \frac{7}{8} & -\frac{3}{4}
-\end{array}
-\right)$$
-
-ולכן: $$[T]_C^B=\begin{pmatrix}
-\frac{3}{8} & \frac{5}{4} \\
-\frac{7}{8} & -\frac{3}{4}
-\end{pmatrix}$$
-
-נעבור למטריצה המייצגת הבאה ונקבל $$[S]_D^C=\begin{pmatrix}
-\begin{array}{c}
-|\\[-0.4ex]
-\left[S\begin{pmatrix}3\\1\end{pmatrix}\right]_D\\[-0.4ex]
-|
-\end{array}
-&
-\begin{array}{c}
-|\\[-0.4ex]
-\left[S\begin{pmatrix}1\\3\end{pmatrix}\right]_D\\[-0.4ex]
-|
-\end{array}
-\end{pmatrix}=\begin{pmatrix}
-\begin{array}{c}
-|\\[-0.4ex]
-\left[\begin{pmatrix}2\\2\end{pmatrix}\right]_D\\[-0.4ex]
-|
-\end{array}
-&
-\begin{array}{c}
-|\\[-0.4ex]
-\left[\begin{pmatrix}0\\4\end{pmatrix}\right]_D\\[-0.4ex]
-|
-\end{array}
-\end{pmatrix}$$ שוב נחשב את וקטורי הקוארדינטות ע"י דירוג מטריצה מורחבת: 
-$$\left(
-\begin{array}{cc|c|c}
-2 & 1 & 2 & 0 \\
--1 & 2 & 2 & 4
-\end{array}
-\right)$$
-
-צורתה המדורגת קנונית היא: 
-$$\left(
-\begin{array}{cc|c|c}
-1 & 0 & \frac{2}{5} & -\frac{4}{5} \\
-0 & 1 & \frac{6}{5} & \frac{8}{5}
-\end{array}
-\right)$$
-
-מכאן מתקיים $$.[S]_D^C=\begin{pmatrix}
-\frac{2}{5} & -\frac{4}{5} \\
-\frac{6}{5} & \frac{8}{5}
-\end{pmatrix}$$ לבסוף, לפי טענה -@prp-homeo-rep נובע כי 
-$$.[S\circ T]_D^B=[S]_D^C[T]_C^B=\begin{pmatrix}
-\frac{2}{5} & -\frac{4}{5} \\
-\frac{6}{5} & \frac{8}{5}
-\end{pmatrix}\begin{pmatrix}
-\frac{3}{8} & \frac{5}{4} \\
-\frac{7}{8} & -\frac{3}{4}
-\end{pmatrix}=\begin{pmatrix}
--\frac{11}{20} & \frac{11}{10} \\
-\frac{37}{20} & \frac{3}{10}
-\end{pmatrix}$$
-:::
-
-נחזור לטענה -@prp-rep-inverse ונוכיח אותה:
+יש לנו מספיק כלים כדי לחזור לטענה -@prp-rep-inverse ולהוכיח אותה:
 
 ::: proof
 נניח כי $\dim(V)=n$. לפי טענה -@prp-homeo-rep מתקיים $$.[I]_B^C[I]_C^B=[\mathrm{Id}_{V}]_{B}^{C}[\mathrm{Id}_{V}]_{C}^{B}=[\mathrm{Id}_{V}\circ\mathrm{Id}_V]_{B}^{B}=[\mathrm{Id}_{V}]_{B}^{B}=I_n$$ לכן, שתי המטריצות הפיכות ומתקיים $$.([I]_C^B)^{-1}=[I]_B^C$$
@@ -1784,7 +1677,12 @@ $T^{-1}$ נקראת העתקה הופכית. המשמעות המעשית של ה
 ההגדרה של ה\"ל הפיכה אנלוגית לזו של מטריצה הפיכה. גם במקרה זה ניתן לוותר על אחת מהדרישות של ההגדרה, לפחות כאשר נתון שוויון מימדים בין התחום לטווח.
 
 ::: {.proposition #prp-inverse-simplified}
-*יהיו $T:V\to W$ ו- $S:W\to V$ ה\"ל כך ש- $\dim(W)=\dim(V)$. אז מתקיים $$.S\circ T=\mathrm{Id}_{V} \iff T\circ S=\mathrm{Id}_{W}$$*
+*יהיו $T:V\to W$ ו- $S:W\to V$ ה"ל כך ש- $\dim(W)=\dim(V)$. אז מתקיים
+
+$$
+.S\circ T=\mathrm{Id}_{V} \iff T\circ S=\mathrm{Id}_{W}
+$$
+*
 :::
 ::: proof
 נניח כי $S\circ T=\mathrm{Id}_{V}$ ונוכיח כי $T\circ S=\mathrm{Id}_{W}$ (הכיוון השני דומה מטעמי סימטריה). לפי תרגיל -@exr-composition, $T$ חח״ע כי $S\circ T$ חח״ע בתור העתקת הזהות. לכן, $T$ גם על לפי משפט \"שלישי חינם\" לאיזומורפיזמים. לבסוף, יהי $w\in W$. קיים $v\in V$ כך ש- $w=T(v)$, ובהתאם נקבל $$(T\circ S)(w)=(T\circ S)(T(v))=T((S\circ T)(v))=T(\mathrm{Id}_{V}(v))=T(v)=w$$ כלומר $T\circ S=\mathrm{Id}_{W}$, כנדרש.
