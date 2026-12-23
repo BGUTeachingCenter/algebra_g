@@ -1390,7 +1390,7 @@ x+y
 תהי $A\in\mathbb{M}_{n\times n}(\mathbb{F})$. הוכיחו כי $T_A:\mathbb{F}^n\to\mathbb{F}^n$ היא איזומורפיזם אם ורק אם $A$ הפיכה.
 :::
 ::: {.callout-note collapse="true" title="פתרון"}
-לפי משפט שלישי חינם לאיזומורפיזמים, $T_A$ היא איזומורפיזם אם ורק אם היא חח"ע. נשים לב כי
+לפי משפט "שלישי חינם" לאיזומורפיזמים, $T_A$ היא איזומורפיזם אם ורק אם היא חח"ע. נשים לב כי
 $$
 \text{$T_A$ חח"ע} \iff \operatorname{Ker}(T_A)=\{\underline{0}\} \iff \mathrm{N}(A)=\operatorname{Ker}(T_A)=\{\underline{0}\} \iff \text{$A$ הפיכה}
 $$
