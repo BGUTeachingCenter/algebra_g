@@ -1630,6 +1630,8 @@ $$
 התרגיל הבא הוא המשך של תרגיל -@exr-matrix-vector וגם של תרגיל -@exr-matrix-matrix.
 
 ::: exercise
+תהי $A\in\mathbb{M}_{n\times n}(\mathbb{F})$ הפיכה.
+
 א. מצאו נוסחה ל- $T_A^{-1}$.
 
 ב. מצאו נוסחה ל- $S_A^{-1}$.
