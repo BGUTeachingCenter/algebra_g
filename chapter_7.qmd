@@ -1368,22 +1368,13 @@ x+y
 1 & 1
 \end{pmatrix}$$
 
-לפי טענה -@prp-homeo, לכל $B\in\mathbb{M}_{2\times 2}(\mathbb{R})$ מתקיים $$.T_A T_B=T_{AB}$$ נראה בהמשך כי $A$ הפיכה. בהנחה שזה נכון, נוכל להציב $B=A^{-1}$ ולקבל $$.T_A T_{A^{-1}}=T_{I_2}=\mathrm{Id}_{\mathbb{R}^2}$$ מכאן נסיק כי $T_A$ הפיכה, ולכן היא איזומורפיזם לפי טענה -@prp-iso-invertible. בנוסף, מתקיים $$.(T_{A})^{-1}=T_{A^{-1}}$$
+קל לראות כי $A$ הפיכה, למשל כי הדטרמיננטה שונה מ-$0$. נשים לב כי
 
-נסיים את הפתרון ע"י חישוב $\det(A)$ ושימוש בנוסחה למטריצה הופכית מסדר $2\times 2$: $$\det(A)=1\neq0$$ לכן זו מטריצה הפיכה, והמטריצה ההופכית נתונה ע"י $$.A^{-1}=\frac{1}{1}\begin{pmatrix}
-1 & -2 \\
--1 & 3
-\end{pmatrix}=\begin{pmatrix}
-1 & -2 \\
--1 & 3
-\end{pmatrix}$$
+$$
+v\in\operatorname{Ker}(T_A) \iff Av=\begin{pmatrix}0\\0\end{pmatrix} \iff v=\begin{pmatrix}0\\0\end{pmatrix} 
+$$
 
-לבסוף, נובע כי $$.T^{-1}\begin{pmatrix}x\\y\end{pmatrix}=T_A^{-1}\begin{pmatrix}x\\y\end{pmatrix}=\begin{pmatrix}
-1 & -2 \\
--1 & 3
-\end{pmatrix}\begin{pmatrix}x\\y\end{pmatrix}=\begin{pmatrix}x-2y\\-x+3y\end{pmatrix}$$
-
-ניתן לבדוק באופן ישיר (בלי מטריצות) כי אכן $$.T\circ T^{-1}=T^{-1}\circ T=\mathrm{Id}_{\mathbb{R}^2}$$
+השתמשנו בעובדה שלממ"ל יש פתרון יחיד (הטריוויאלי). מכאן נובע כי $T=T_A$ היא חח"ע ולכן איזמורפיזם לפי משפט "שלישי חינם".
 :::
 
 ::: exercise
