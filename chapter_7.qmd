@@ -1363,7 +1363,7 @@ x+y
 \end{pmatrix}$$ הראו כי היא איזומורפיזם.
 :::
 ::: {.callout-note collapse="true" title="פתרון"}
-כאן $$,T=T_A$$ כאשר $$.A=\begin{pmatrix}
+כאן $,T=T_A$ כאשר $$.A=\begin{pmatrix}
 3 & 2 \\
 1 & 1
 \end{pmatrix}$$
@@ -1371,10 +1371,10 @@ x+y
 קל לראות כי $A$ הפיכה, למשל כי הדטרמיננטה שונה מ-$0$. נשים לב כי
 
 $$
-v\in\operatorname{Ker}(T_A) \iff Av=\begin{pmatrix}0\\0\end{pmatrix} \iff v=\begin{pmatrix}0\\0\end{pmatrix} 
+.v\in\operatorname{Ker}(T) \iff Av=\begin{pmatrix}0\\0\end{pmatrix} \iff v=\begin{pmatrix}0\\0\end{pmatrix} 
 $$
 
-השתמשנו בעובדה שלממ"ל יש פתרון יחיד (הטריוויאלי). מכאן נובע כי $T=T_A$ היא חח"ע ולכן איזמורפיזם לפי משפט "שלישי חינם".
+השתמשנו בעובדה שלממ"ל יש פתרון יחיד (הטריוויאלי). מכאן נובע כי $T$ היא חח"ע ולכן איזמורפיזם לפי משפט "שלישי חינם".
 :::
 
 ::: exercise
