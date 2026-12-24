@@ -1401,78 +1401,16 @@ $$
 תהי $A\in M_{n\times n}(\mathbb{F})$. נגדיר ה"ל $S_A:\mathbb{M}_{n\times n}(\mathbb{F})\to\mathbb{M}_{n\times n}(\mathbb{F})$ ע"י $$.S_A(B)=AB$$ הוכיחו כי היא איזומורפיזם אם ורק אם $A$ הפיכה.
 :::
 ::: {.callout-note collapse="true" title="פתרון"}
-נראה כי $\operatorname{Ker}(S_A)=\underline{\mathbf{0}_{n\times n}}$ ונסיק כי $S_A$ היא איזומורפיזם, לפי משפט "שלישי חינם". נשים לב כי
+בכיוון הראשון, נניח כי $A$ הפיכה ונוכיח כי $S_A$ היא איזומורפיזם. לפי משפט "שלישי חינם", די להראות כי $\operatorname{Ker}(S_A)=\{\mathbf{0}_{n\times n}\$. נשים לב כי
+
 $$
 .B\in\operatorname{Ker}(S_A) \iff AB=\mathbf{0}_{n\times n} \iff B=\mathbf{0}_{n\times n}
 $$
 
-המעבר האחרון נכון כי $A$ הפיכה ולכן ניתן להכפיל ב-$A^{-1}$.
+המעבר האחרון נכון כי $A$ הפיכה ולכן ניתן להכפיל ב-$A^{-1}$. לכן $\operatorname{Ker}(S_A)=\{\mathbf{0}_{n\times n}\$ כנדרש.
 
-ב.  די להראות ש- $S_A$ אינה על, או לחילופין שהיא אינה חח״ע. אין צורך בשתי הבדיקות, אך נעבור על שתיהן.
+בכיוון השני, נניח כי $S_A$ היא איזומורפיזם. בפרט, היא על ולכן קיים פתרון למשוואה $AB=I_n$. באופן שקול, $A$ הפיכה.
 
-$S_A$ אינה על: $A$ אינה הפיכה, ולכן אין פתרון למשוואה $$.AB=I_n$$ זה מראה כי $I_n\notin \mathop{\mathrm{Im}}(S_A)$, כלומר $S_A$ אינה על. למעשה, לא קיימת אף מטריצה הפיכה ב- $\mathop{\mathrm{Im}}(S_A)$.
-
-$S_A$ אינה חח״ע: נתון כי $A$ אינה הפיכה, ולכן קיים $\underline{0}\neq v\in\mathbb{F}^n$ כך ש- $Av=\underline{0}$. נסמן $$,B_v=\begin{pmatrix}
-    \begin{array}{c}
-    |\\[-0.4ex]
-    v\\[-0.4ex]
-    |
-    \end{array}
-    &
-    \begin{array}{c}
-    |\\[-0.4ex]
-    v\\[-0.4ex]
-    |
-    \end{array}
-    &
-    \cdots
-    &
-    \begin{array}{c}
-    |\\[-0.4ex]
-    v\\[-0.4ex]
-    |
-    \end{array}
-    \end{pmatrix}$$ ונשים לב כי $$.S_A(B_v)=A\begin{pmatrix}
-    \begin{array}{c}
-    |\\[-0.4ex]
-    v\\[-0.4ex]
-    |
-    \end{array}
-    &
-    \begin{array}{c}
-    |\\[-0.4ex]
-    v\\[-0.4ex]
-    |
-    \end{array}
-    &
-    \cdots
-    &
-    \begin{array}{c}
-    |\\[-0.4ex]
-    v\\[-0.4ex]
-    |
-    \end{array}
-    \end{pmatrix}=\begin{pmatrix}
-    \begin{array}{c}
-    |\\[-0.4ex]
-    Av\\[-0.4ex]
-    |
-    \end{array}
-    &
-    \begin{array}{c}
-    |\\[-0.4ex]
-    Av\\[-0.4ex]
-    |
-    \end{array}
-    &
-    \cdots
-    &
-    \begin{array}{c}
-    |\\[-0.4ex]
-    Av\\[-0.4ex]
-    |
-    \end{array}
-    \end{pmatrix}=\mathbf{0}_{n\times n}$$ קיבלנו כי $0_{n\times n}\neq B_v\in\mathop{\mathrm{Ker}}(S_A)$, ולכן $\mathop{\mathrm{Ker}}(S_A)\neq \Set{0_{n\times n}}$. זה מראה כי $S_A$ אינה חח״ע.
 :::
 
 ## העשרה: הרכבה של העתקות לינאריות
