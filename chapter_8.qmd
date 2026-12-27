@@ -629,7 +629,7 @@ x-\lambda_i & \cdots & 0 & 0 & \cdots & 0 \\
 \vdots & \ddots & \vdots & \vdots &\ddots & \vdots \\
 *& \cdots & * & * & \cdots & *
 \end{pmatrix}=(x-\lambda_i)^{g_i}q_i(x)
-\end{aligned}$$ משכנו החוצה את הגורם $x-\lambda_i$ מכל אחת מ- $g_i$ השורות הראשונות, ולכן נשארו עם הדטרמיננטה $$.q_i(x)=\det\begin{pmatrix}
+\end{aligned}$$ משכנו החוצה את הגורם $x-\lambda_i$ מכל אחת מ- $g_i$ השורות הראשונות, ולכן נשארנו עם הדטרמיננטה $$.q_i(x)=\det\begin{pmatrix}
 1 & \cdots & 0 & 0 & \cdots & 0 \\
 \vdots & \ddots & \vdots & \vdots &\ddots & \vdots \\
 0 & \cdots & 1 & 0 & \cdots & 0 \\
