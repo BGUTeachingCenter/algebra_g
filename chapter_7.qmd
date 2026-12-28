@@ -156,20 +156,7 @@ $T$ אינה לינארית. הדרך הפשוטה ביותר להראות זא�
     2x+z
     \end{pmatrix}$$
 
-ג.  תהי $\theta\in\mathbb{R}$. נסמן $$.A=\begin{pmatrix}
-    \cos{\theta} & -\sin{\theta} \\
-    \sin{\theta} & \cos{\theta} 
-    \end{pmatrix}$$ נקבל ה"ל $T_A:\mathbb{R}^2\to \mathbb{R}^2$ הנתונה ע"י $$.T_A\begin{pmatrix}x\\y\end{pmatrix}=\begin{pmatrix}
-    \cos{\theta} & -\sin{\theta} \\
-    \sin{\theta} & \cos{\theta} 
-    \end{pmatrix}\begin{pmatrix}x\\y\end{pmatrix}=\begin{pmatrix}
-    x\cos{\theta}-y\sin{\theta} \\
-    x\sin{\theta}+y\cos{\theta}
-    \end{pmatrix}$$
-
- במקרה זה ל- $T_A$ יש משמעות גיאומטרית של סיבוב וקטור הקלט $\begin{pmatrix}x\\y\end{pmatrix}$ בזווית $\theta$ נגד כיוון השעון, ולכן $A$ נקראת מטריצת סיבוב. זו פעולה אנלוגית להכפלת $z=x+iy$ במספר $e^{i\theta}=\cos{\theta}+i\sin{\theta}$ במישור המרוכב $\mathbb{C}$. אכן: $$(\cos{\theta}+i\sin{\theta})(x+iy)=x\cos{\theta}-y\sin{\theta}+i(x\sin{\theta}+y\cos{\theta})$$
-
-ד.  נסמן $$.A=\begin{pmatrix}
+ג.  נסמן $$.A=\begin{pmatrix}
     0 & 1 \\
     1 & 0
     \end{pmatrix}$$ נקבל ה"ל $T_A:\mathbb{R}^2\to \mathbb{R}^2$ הנתונה ע"י $$.T_A\begin{pmatrix}x\\y\end{pmatrix}=\begin{pmatrix}
@@ -178,7 +165,7 @@ $T$ אינה לינארית. הדרך הפשוטה ביותר להראות זא�
     \end{pmatrix}\begin{pmatrix}x\\y\end{pmatrix}=\begin{pmatrix}
     y \\
     x
-    \end{pmatrix}$$ כאן המשמעות הגיאומטרית של פעולת $T_A$ היא שיקוף ביחס לישר $y=x$.
+    \end{pmatrix}$$ 
 
 ::: exercise
 הראו כי $T:\mathbb{R}^3\to\mathbb{R}^3$ הנתונה ע"י $$T\begin{pmatrix}x\\y\\z\end{pmatrix}=\begin{pmatrix}2x+5y+z\\3x-y+2z\\y-5z\end{pmatrix}$$ היא ה"ל.
