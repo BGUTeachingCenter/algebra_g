@@ -594,50 +594,12 @@ g_1&=\dim(V_2)=\dim\left(\mathop{\mathrm{N}}(2I_3-A)\right)=\dim\left(\mathop{\m
 \end{pmatrix}\right)=1
 \end{aligned}$$ אין צורך למצוא בסיס, כי כבר רואים שמתקיים $g_1<a_1$, ולכן אין מספיק ו\"ע לבסיס לכל המרחב. למעשה, ניתן למצוא לכל היותר שני ו\"ע בת\"ל במקרה זה.
 :::
-נשאלת השאלה: האם השוויון $g_i=a_i$ לכל ע\"ע $\lambda_i$ הוא גם תנאי הכרחי ללכסינות? התשובה היא כן. קודם כל נוכיח טענת עזר - ההוכחה היא [לצורך העשרה]{.underline} לסקרנים.
+נשאלת השאלה: האם השוויון $g_i=a_i$ לכל ע\"ע $\lambda_i$ הוא גם תנאי הכרחי ללכסינות? התשובה היא כן. קודם כל נציין טענת עזר, אך נדחה את הוכחתה (שיש בה דטרמיננטה מעט יוצאת דופן) להעשרה בסוף הפרק.
 
 ::: {.proposition #prp-geo-alg}
 *תהי $A\in\mathbb{M}_{n\times n}(\mathbb{F})$ עם ע\"ע $\lambda_1,...,\lambda_k\in\mathbb{F}$. לכל $1\leq i\leq k$ מתקיים $$.g_i\leq a_i$$*
 :::
-::: proof
-יהי $1\leq i\leq k$. קיים בסיס $$B_i=\Set{v_{i1},...,v_{ig_i}}$$ למרחב העצמי $V_{\lambda_i}$. אם $g_i=n$, אז $V_{\lambda_i}=\mathbb{F}^n$, ולכן לכל $v\in\mathbb{F}^n$ מתקיים $Av=\lambda_i v$. מכאן $A=\lambda_i I_n$, ולכן $$.p_A(x)=\det(xI_n-A)=\det((x-\lambda_i)I_n)=(x-\lambda_i)^n$$
-לכן $a_i=n=g_i$.
 
-כעת נניח כי $g_i<n$, ונשלים את $B_i$ לבסיס $B'_i$ לכל $\mathbb{F}^n$ ע\"י הוספת וקטורים $w_1,...,w_{m_i}$ כאשר $m_i=n-g_i$. נסמן $A'=[T_A]_{B'_i}^{B'_i}$. מתקיים $$[T_A]_{B'_i}^{B'_i}=\begin{pmatrix}
-\lambda_i & \cdots & 0 & * & \cdots & * \\
-\vdots & \ddots & \vdots & \vdots &\ddots & \vdots \\
-0 & \cdots & \lambda_i & * & \cdots & * \\
-0 & \cdots & 0 & * & \cdots & * \\
-\vdots & \ddots & \vdots & \vdots &\ddots & \vdots \\
-0 & \cdots & 0 & * & \cdots & *
-\end{pmatrix}$$
-
-$A'$ דומה ל- $A$ כי מתקיים $$.A'=[T_A]_{B'_i}^{B'_i}=[I]_{B_i'}^E[T_A]_E^E([I]_{B_i'}^E)^{-1}=[I]_{B_i'}^EA([I]_{B_i'}^E)^{-1}$$ לכן, לפי טענה -@prp-char-poly ותכונות דטרמיננטה (ביחס לשחלוף וכפל שורה בסקלר) מתקיים: $$\begin{aligned}
-p_A(x)=p_{A'}(x)&=\det\begin{pmatrix}
-x-\lambda_i & \cdots & 0 & * & \cdots & * \\
-\vdots & \ddots & \vdots & \vdots &\ddots & \vdots \\
-0 & \cdots & x-\lambda_i & * & \cdots & * \\
-0 & \cdots & 0 & * & \cdots & * \\
-\vdots & \ddots & \vdots & \vdots &\ddots & \vdots \\
-0 & \cdots & 0 & * & \cdots & *
-\end{pmatrix} \\
-&\underbrace{=}_{\text{שחלוף}}\det\begin{pmatrix}
-x-\lambda_i & \cdots & 0 & 0 & \cdots & 0 \\
-\vdots & \ddots & \vdots & \vdots &\ddots & \vdots \\
-0 & \cdots & x-\lambda_i & 0 & \cdots & 0 \\
-*& \cdots & * & * & \cdots & * \\
-\vdots & \ddots & \vdots & \vdots &\ddots & \vdots \\
-*& \cdots & * & * & \cdots & *
-\end{pmatrix}=(x-\lambda_i)^{g_i}q_i(x)
-\end{aligned}$$ משכנו החוצה את הגורם $x-\lambda_i$ מכל אחת מ- $g_i$ השורות הראשונות, ולכן נשארנו עם הדטרמיננטה $$.q_i(x)=\det\begin{pmatrix}
-1 & \cdots & 0 & 0 & \cdots & 0 \\
-\vdots & \ddots & \vdots & \vdots &\ddots & \vdots \\
-0 & \cdots & 1 & 0 & \cdots & 0 \\
-*& \cdots & * & * & \cdots & * \\
-\vdots & \ddots & \vdots & \vdots &\ddots & \vdots \\
-*& \cdots & * & * & \cdots & *
-\end{pmatrix}$$ זהו פולינום ממעלה $m_i=n-g_i$. ייתכן שהוא מתחלק ב- $(x-\lambda_i)$ וייתכן שלא, אבל בכל אופן המעריך של $x-\lambda_i$ בפיצול של $p_A(x)$ הוא לפחות $g_i$. כלומר מתקיים $$.g_i\leq a_i$$
-:::
 ::: {.corollary #cor-simple-eigenvalue}
 *תהי $A\in\mathbb{M}_{n\times n}(\mathbb{F})$ עם ע\"ע $\lambda_i\in\mathbb{F}$. אם $a_i=1$, אז $g_i=1$.*
 :::
@@ -1050,4 +1012,49 @@ p(A)&=Pp(D)P^{-1}=\begin{pmatrix}
 0 & 1 \\
 0 & 0
 \end{pmatrix}$$ מתקיים $A^2=\mathbf{0}_{2\times 2}$, אך $A$ עצמה אינה לכסינה. כבר הראינו זאת בסעיף ב' של תרגיל -@exr-not-similar.
+:::
+
+## העשרה
+### הוכחת אי-השוויון בין הריבויים
+
+נוכיח את טענה -@prp-geo-alg:
+
+::: proof
+יהי $1\leq i\leq k$. קיים בסיס $$B_i=\Set{v_{i1},...,v_{ig_i}}$$ למרחב העצמי $V_{\lambda_i}$. אם $g_i=n$, אז $V_{\lambda_i}=\mathbb{F}^n$, ולכן לכל $v\in\mathbb{F}^n$ מתקיים $Av=\lambda_i v$. מכאן $A=\lambda_i I_n$, ולכן $$.p_A(x)=\det(xI_n-A)=\det((x-\lambda_i)I_n)=(x-\lambda_i)^n$$
+לכן $a_i=n=g_i$.
+
+כעת נניח כי $g_i<n$, ונשלים את $B_i$ לבסיס $B'_i$ לכל $\mathbb{F}^n$ ע\"י הוספת וקטורים $w_1,...,w_{m_i}$ כאשר $m_i=n-g_i$. נסמן $A'=[T_A]_{B'_i}^{B'_i}$. מתקיים $$[T_A]_{B'_i}^{B'_i}=\begin{pmatrix}
+\lambda_i & \cdots & 0 & * & \cdots & * \\
+\vdots & \ddots & \vdots & \vdots &\ddots & \vdots \\
+0 & \cdots & \lambda_i & * & \cdots & * \\
+0 & \cdots & 0 & * & \cdots & * \\
+\vdots & \ddots & \vdots & \vdots &\ddots & \vdots \\
+0 & \cdots & 0 & * & \cdots & *
+\end{pmatrix}$$
+
+$A'$ דומה ל- $A$ כי מתקיים $$.A'=[T_A]_{B'_i}^{B'_i}=[I]_{B_i'}^E[T_A]_E^E([I]_{B_i'}^E)^{-1}=[I]_{B_i'}^EA([I]_{B_i'}^E)^{-1}$$ לכן, לפי טענה -@prp-char-poly ותכונות דטרמיננטה (ביחס לשחלוף וכפל שורה בסקלר) מתקיים: $$\begin{aligned}
+p_A(x)=p_{A'}(x)&=\det\begin{pmatrix}
+x-\lambda_i & \cdots & 0 & * & \cdots & * \\
+\vdots & \ddots & \vdots & \vdots &\ddots & \vdots \\
+0 & \cdots & x-\lambda_i & * & \cdots & * \\
+0 & \cdots & 0 & * & \cdots & * \\
+\vdots & \ddots & \vdots & \vdots &\ddots & \vdots \\
+0 & \cdots & 0 & * & \cdots & *
+\end{pmatrix} \\
+&\underbrace{=}_{\text{שחלוף}}\det\begin{pmatrix}
+x-\lambda_i & \cdots & 0 & 0 & \cdots & 0 \\
+\vdots & \ddots & \vdots & \vdots &\ddots & \vdots \\
+0 & \cdots & x-\lambda_i & 0 & \cdots & 0 \\
+*& \cdots & * & * & \cdots & * \\
+\vdots & \ddots & \vdots & \vdots &\ddots & \vdots \\
+*& \cdots & * & * & \cdots & *
+\end{pmatrix}=(x-\lambda_i)^{g_i}q_i(x)
+\end{aligned}$$ משכנו החוצה את הגורם $x-\lambda_i$ מכל אחת מ- $g_i$ השורות הראשונות, ולכן נשארנו עם הדטרמיננטה $$.q_i(x)=\det\begin{pmatrix}
+1 & \cdots & 0 & 0 & \cdots & 0 \\
+\vdots & \ddots & \vdots & \vdots &\ddots & \vdots \\
+0 & \cdots & 1 & 0 & \cdots & 0 \\
+*& \cdots & * & * & \cdots & * \\
+\vdots & \ddots & \vdots & \vdots &\ddots & \vdots \\
+*& \cdots & * & * & \cdots & *
+\end{pmatrix}$$ זהו פולינום ממעלה $m_i=n-g_i$. ייתכן שהוא מתחלק ב- $(x-\lambda_i)$ וייתכן שלא, אבל בכל אופן המעריך של $x-\lambda_i$ בפיצול של $p_A(x)$ הוא לפחות $g_i$. כלומר מתקיים $$.g_i\leq a_i$$
 :::
