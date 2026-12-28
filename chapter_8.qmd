@@ -28,7 +28,6 @@ a_1^k & 0 & \cdots & 0 \\
 
 ב.  עבור ע\"ע $\lambda\in\mathbb{F}$ המרחב העצמי שלו הוא $$.V_{\lambda}=\Set{v\in\mathbb{F}^n|Av=\lambda v}$$ המרחב העצמי מורכב מכל הו\"ע המתאימים ל- $\lambda$, יחד עם וקטור האפס.
 :::
-![כאן $v=\begin{pmatrix}1 \\ 1\end{pmatrix}$ הוא ו\"ע המתאים לע\"ע $\lambda=3$](images/Eigenvector.png){#fig-Eigenvector width="60%" fig-align="center"}
 
 ::: remark
 כל ע\"ע של $A$ גם נקרא ע\"ע של $T_A$, אך נתמקד במטריצות. אכן, לפי הגדרת $T_A$ מתקיים $T_Av=Av$. מכאן שלכל $\lambda\in\mathbb{F},v\neq\underline{0}$ מתקיים $$.T_Av=\lambda v \iff Av=\lambda v$$ לכן, גם אם ההקשר הוא ה\"ל ניתן לעבור למטריצה המתאימה ולבצע עליה את החישובים כדי למצוא את הע\"ע ואת המרחבים העצמיים המתאימים. נוח להתמקד במטריצות מלכתחילה וכך נעשה.
@@ -50,12 +49,8 @@ a_1^k & 0 & \cdots & 0 \\
 2 & 1 \\
 1 & 2
 \end{pmatrix}\begin{pmatrix}1\\0\end{pmatrix}=\begin{pmatrix}2\\1\end{pmatrix}\neq \lambda\cdot\begin{pmatrix}1\\0\end{pmatrix}$$
+:::
 
-::: {#fig-Eigen .figure}
-![](simulations/Eigen.html?embed=1){width=800 height=800}
-<figcaption>יש בדיוק שני וקטורים עצמיים בחצי העליון של מעגל היחידה</figcaption>
-:::
-:::
 ::: {.proposition #prp-eigen-det}
 *תהי $A\in\mathbb{M}_{n\times n}(\mathbb{F})$ ויהי $\lambda\in\mathbb{F}$ (לא בהכרח ע\"ע). אז מתקיים:*
 
@@ -1009,11 +1004,10 @@ p(\lambda_1) & 0 & \cdots & 0 \\
 \vdots & \vdots & \ddots & \vdots \\
 0 & 0 & \cdots & \lambda_n
 \end{pmatrix}$$
-
-
 :::
+
 ::: example
-נחזור למטריצה $$A=\begin{pmatrix}
+נחזור למטריצה $$.A=\begin{pmatrix}
 5 & -2 & -2\\
 2 & 1 & -2\\
 2 & -2 & 1
