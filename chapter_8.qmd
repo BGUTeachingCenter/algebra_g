@@ -870,6 +870,74 @@ A^k&=PD^kP^{-1}=\begin{pmatrix}
 0 & 0 & 1
 \end{pmatrix}$$ אם $k$ אי-זוגי אז $D^k=D$, ואם $k$ זוגי אז $D^k=D^2$. לכן, לכל $k=2m-1$ אי-זוגי נקבל $$.A^{2m-1}=PD^{2m-1}P^{-1}=PDP^{-1}=A$$ לעומת זאת, לכל $k=2m$ זוגי נקבל $$.A^{2m}=PD^{2m}P^{-1}=PD^2P^{-1}=A^2$$
 :::
+
+::: exercise
+יהיו $A\in\mathbb{M}_{n\times n}(\mathbb{C})$ ו- $k\in\mathbb{N}$. נניח כי $A^k=\mathbf{0}_{n\times n}$.
+
+א.  הראו כי $0$ הוא הע\"ע היחיד של $A$. מהו הריבוי האלגברי שלו?
+
+ב.  האם $A$ בהכרח לכסינה?
+:::
+::: {.callout-note collapse="true" title="פתרון"}
+א.  יהי $\lambda\in\mathbb{C}$ ע\"ע של $A$ (תמיד יש לפחות ע\"ע מרוכב אחד) המתאים לו\"ע $v\in\mathbb{C}^n$. מצד אחד: $$A^kv=\lambda^kv$$
+
+מצד שני: $$A^kv=\mathbf{0}_{n\times n}v=\underline{0}$$
+
+מכאן נובע כי $$,\lambda^k v=\underline{0}$$ וזה גורר $$\lambda^k=0$$ כי אחרת כפל ב- $\frac{1}{\lambda^k}$ ייתן $v=\underline{0}$ וזו סתירה להגדרת ו\"ע. לכן, בהכרח $\lambda=0$ כנדרש. הריבוי האלגברי שלו הוא $n$, כי אין עוד ע\"ע וסכום הריבויים האלגבריים של מטריצה מסדר $n\times n$ הוא תמיד $n$.
+
+ב.  התשובה היא לא. ראשית נשים לב שאם $A$ לכסינה, אז היא דומה למטריצה האלכסונית $\mathbf{0}_{n\times n}$ ולכן קיימת $P\in\mathbb{M}_{n\times n}(\mathbb{C})$ כך ש- $$.A=P\cdot\mathbf{0}_{n\times n}\cdot P^{-1}=\mathbf{0}_{n\times n}$$ אם כן, כדוגמה נגדית נמצא פתרון לא טריוויאלי למשוואה $A^k=\mathbf{0}_{n\times n}$ עבור $n,k\in\mathbb{N}$ מסוימים. נבחר $n=k=2$ ומטריצה $$.A=\begin{pmatrix}
+0 & 1 \\
+0 & 0
+\end{pmatrix}$$ מתקיים $A^2=\mathbf{0}_{2\times 2}$, אך $A$ עצמה אינה לכסינה. כבר הראינו זאת בסעיף ב' של תרגיל -@exr-not-similar.
+:::
+
+## העשרה
+### הוכחת אי-השוויון בין הריבויים
+
+נוכיח את טענה -@prp-geo-alg:
+
+::: proof
+יהי $1\leq i\leq k$. קיים בסיס $$B_i=\Set{v_{i1},...,v_{ig_i}}$$ למרחב העצמי $V_{\lambda_i}$. אם $g_i=n$, אז $V_{\lambda_i}=\mathbb{F}^n$, ולכן לכל $v\in\mathbb{F}^n$ מתקיים $Av=\lambda_i v$. מכאן $A=\lambda_i I_n$, ולכן $$.p_A(x)=\det(xI_n-A)=\det((x-\lambda_i)I_n)=(x-\lambda_i)^n$$
+לכן $a_i=n=g_i$.
+
+כעת נניח כי $g_i<n$, ונשלים את $B_i$ לבסיס $B'_i$ לכל $\mathbb{F}^n$ ע\"י הוספת וקטורים $w_1,...,w_{m_i}$ כאשר $m_i=n-g_i$. נסמן $A'=[T_A]_{B'_i}^{B'_i}$. מתקיים $$[T_A]_{B'_i}^{B'_i}=\begin{pmatrix}
+\lambda_i & \cdots & 0 & * & \cdots & * \\
+\vdots & \ddots & \vdots & \vdots &\ddots & \vdots \\
+0 & \cdots & \lambda_i & * & \cdots & * \\
+0 & \cdots & 0 & * & \cdots & * \\
+\vdots & \ddots & \vdots & \vdots &\ddots & \vdots \\
+0 & \cdots & 0 & * & \cdots & *
+\end{pmatrix}$$
+
+$A'$ דומה ל- $A$ כי מתקיים $$.A'=[T_A]_{B'_i}^{B'_i}=[I]_{B_i'}^E[T_A]_E^E([I]_{B_i'}^E)^{-1}=[I]_{B_i'}^EA([I]_{B_i'}^E)^{-1}$$ לכן, לפי טענה -@prp-char-poly ותכונות דטרמיננטה (ביחס לשחלוף וכפל שורה בסקלר) מתקיים: $$\begin{aligned}
+p_A(x)=p_{A'}(x)&=\det\begin{pmatrix}
+x-\lambda_i & \cdots & 0 & * & \cdots & * \\
+\vdots & \ddots & \vdots & \vdots &\ddots & \vdots \\
+0 & \cdots & x-\lambda_i & * & \cdots & * \\
+0 & \cdots & 0 & * & \cdots & * \\
+\vdots & \ddots & \vdots & \vdots &\ddots & \vdots \\
+0 & \cdots & 0 & * & \cdots & *
+\end{pmatrix} \\
+&\underbrace{=}_{\text{שחלוף}}\det\begin{pmatrix}
+x-\lambda_i & \cdots & 0 & 0 & \cdots & 0 \\
+\vdots & \ddots & \vdots & \vdots &\ddots & \vdots \\
+0 & \cdots & x-\lambda_i & 0 & \cdots & 0 \\
+*& \cdots & * & * & \cdots & * \\
+\vdots & \ddots & \vdots & \vdots &\ddots & \vdots \\
+*& \cdots & * & * & \cdots & *
+\end{pmatrix}=(x-\lambda_i)^{g_i}q_i(x)
+\end{aligned}$$ משכנו החוצה את הגורם $x-\lambda_i$ מכל אחת מ- $g_i$ השורות הראשונות, ולכן נשארנו עם הדטרמיננטה $$.q_i(x)=\det\begin{pmatrix}
+1 & \cdots & 0 & 0 & \cdots & 0 \\
+\vdots & \ddots & \vdots & \vdots &\ddots & \vdots \\
+0 & \cdots & 1 & 0 & \cdots & 0 \\
+*& \cdots & * & * & \cdots & * \\
+\vdots & \ddots & \vdots & \vdots &\ddots & \vdots \\
+*& \cdots & * & * & \cdots & *
+\end{pmatrix}$$ זהו פולינום ממעלה $m_i=n-g_i$. ייתכן שהוא מתחלק ב- $(x-\lambda_i)$ וייתכן שלא, אבל בכל אופן המעריך של $x-\lambda_i$ בפיצול של $p_A(x)$ הוא לפחות $g_i$. כלומר מתקיים $$.g_i\leq a_i$$
+:::
+
+### הצבת מטריצה בפולינום והקשר ללכסון
+
 ניזכר כיצד מגדירים $p(A)$ עבור פולינום $p(x)$ ומטריצה $A\in\mathbb{M}_{n\times n}(\mathbb{F})$. ההגדרה היא באמצעות צירוף לינארי של חזקות המטריצה, כאשר $A^0=I_n$.
 
 ::: example
@@ -993,68 +1061,4 @@ p(A)&=Pp(D)P^{-1}=\begin{pmatrix}
 294 & -294 & 8
 \end{pmatrix}
 \end{aligned}$$
-:::
-::: exercise
-יהיו $A\in\mathbb{M}_{n\times n}(\mathbb{C})$ ו- $k\in\mathbb{N}$. נניח כי $A^k=\mathbf{0}_{n\times n}$.
-
-א.  הראו כי $0$ הוא הע\"ע היחיד של $A$. מהו הריבוי האלגברי שלו?
-
-ב.  האם $A$ בהכרח לכסינה?
-:::
-::: {.callout-note collapse="true" title="פתרון"}
-א.  יהי $\lambda\in\mathbb{C}$ ע\"ע של $A$ (תמיד יש לפחות ע\"ע מרוכב אחד) המתאים לו\"ע $v\in\mathbb{C}^n$. מצד אחד: $$A^kv=\lambda^kv$$
-
-מצד שני: $$A^kv=\mathbf{0}_{n\times n}v=\underline{0}$$
-
-מכאן נובע כי $$,\lambda^k v=\underline{0}$$ וזה גורר $$\lambda^k=0$$ כי אחרת כפל ב- $\frac{1}{\lambda^k}$ ייתן $v=\underline{0}$ וזו סתירה להגדרת ו\"ע. לכן, בהכרח $\lambda=0$ כנדרש. הריבוי האלגברי שלו הוא $n$, כי אין עוד ע\"ע וסכום הריבויים האלגבריים של מטריצה מסדר $n\times n$ הוא תמיד $n$.
-
-ב.  התשובה היא לא. ראשית נשים לב שאם $A$ לכסינה, אז היא דומה למטריצה האלכסונית $\mathbf{0}_{n\times n}$ ולכן קיימת $P\in\mathbb{M}_{n\times n}(\mathbb{C})$ כך ש- $$.A=P\cdot\mathbf{0}_{n\times n}\cdot P^{-1}=\mathbf{0}_{n\times n}$$ אם כן, כדוגמה נגדית נמצא פתרון לא טריוויאלי למשוואה $A^k=\mathbf{0}_{n\times n}$ עבור $n,k\in\mathbb{N}$ מסוימים. נבחר $n=k=2$ ומטריצה $$.A=\begin{pmatrix}
-0 & 1 \\
-0 & 0
-\end{pmatrix}$$ מתקיים $A^2=\mathbf{0}_{2\times 2}$, אך $A$ עצמה אינה לכסינה. כבר הראינו זאת בסעיף ב' של תרגיל -@exr-not-similar.
-:::
-
-## העשרה
-### הוכחת אי-השוויון בין הריבויים
-
-נוכיח את טענה -@prp-geo-alg:
-
-::: proof
-יהי $1\leq i\leq k$. קיים בסיס $$B_i=\Set{v_{i1},...,v_{ig_i}}$$ למרחב העצמי $V_{\lambda_i}$. אם $g_i=n$, אז $V_{\lambda_i}=\mathbb{F}^n$, ולכן לכל $v\in\mathbb{F}^n$ מתקיים $Av=\lambda_i v$. מכאן $A=\lambda_i I_n$, ולכן $$.p_A(x)=\det(xI_n-A)=\det((x-\lambda_i)I_n)=(x-\lambda_i)^n$$
-לכן $a_i=n=g_i$.
-
-כעת נניח כי $g_i<n$, ונשלים את $B_i$ לבסיס $B'_i$ לכל $\mathbb{F}^n$ ע\"י הוספת וקטורים $w_1,...,w_{m_i}$ כאשר $m_i=n-g_i$. נסמן $A'=[T_A]_{B'_i}^{B'_i}$. מתקיים $$[T_A]_{B'_i}^{B'_i}=\begin{pmatrix}
-\lambda_i & \cdots & 0 & * & \cdots & * \\
-\vdots & \ddots & \vdots & \vdots &\ddots & \vdots \\
-0 & \cdots & \lambda_i & * & \cdots & * \\
-0 & \cdots & 0 & * & \cdots & * \\
-\vdots & \ddots & \vdots & \vdots &\ddots & \vdots \\
-0 & \cdots & 0 & * & \cdots & *
-\end{pmatrix}$$
-
-$A'$ דומה ל- $A$ כי מתקיים $$.A'=[T_A]_{B'_i}^{B'_i}=[I]_{B_i'}^E[T_A]_E^E([I]_{B_i'}^E)^{-1}=[I]_{B_i'}^EA([I]_{B_i'}^E)^{-1}$$ לכן, לפי טענה -@prp-char-poly ותכונות דטרמיננטה (ביחס לשחלוף וכפל שורה בסקלר) מתקיים: $$\begin{aligned}
-p_A(x)=p_{A'}(x)&=\det\begin{pmatrix}
-x-\lambda_i & \cdots & 0 & * & \cdots & * \\
-\vdots & \ddots & \vdots & \vdots &\ddots & \vdots \\
-0 & \cdots & x-\lambda_i & * & \cdots & * \\
-0 & \cdots & 0 & * & \cdots & * \\
-\vdots & \ddots & \vdots & \vdots &\ddots & \vdots \\
-0 & \cdots & 0 & * & \cdots & *
-\end{pmatrix} \\
-&\underbrace{=}_{\text{שחלוף}}\det\begin{pmatrix}
-x-\lambda_i & \cdots & 0 & 0 & \cdots & 0 \\
-\vdots & \ddots & \vdots & \vdots &\ddots & \vdots \\
-0 & \cdots & x-\lambda_i & 0 & \cdots & 0 \\
-*& \cdots & * & * & \cdots & * \\
-\vdots & \ddots & \vdots & \vdots &\ddots & \vdots \\
-*& \cdots & * & * & \cdots & *
-\end{pmatrix}=(x-\lambda_i)^{g_i}q_i(x)
-\end{aligned}$$ משכנו החוצה את הגורם $x-\lambda_i$ מכל אחת מ- $g_i$ השורות הראשונות, ולכן נשארנו עם הדטרמיננטה $$.q_i(x)=\det\begin{pmatrix}
-1 & \cdots & 0 & 0 & \cdots & 0 \\
-\vdots & \ddots & \vdots & \vdots &\ddots & \vdots \\
-0 & \cdots & 1 & 0 & \cdots & 0 \\
-*& \cdots & * & * & \cdots & * \\
-\vdots & \ddots & \vdots & \vdots &\ddots & \vdots \\
-*& \cdots & * & * & \cdots & *
-\end{pmatrix}$$ זהו פולינום ממעלה $m_i=n-g_i$. ייתכן שהוא מתחלק ב- $(x-\lambda_i)$ וייתכן שלא, אבל בכל אופן המעריך של $x-\lambda_i$ בפיצול של $p_A(x)$ הוא לפחות $g_i$. כלומר מתקיים $$.g_i\leq a_i$$
 :::
