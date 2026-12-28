@@ -105,10 +105,6 @@ $$
 ב.  מתקיים $$.T(0_V)=T(0\cdot 0_V)=0\cdot T(0_V)=0_W$$
 
 :::
-::: {#fig-LinearMap .figure}
-![](simulations/LinearMap.html?embed=1){width=800 height=800}
-<figcaption>ה"ל פועלת לחוד על וקטורי הבסיס של מרחב התחום, והיא שולחת כל צירוף לינארי שלהם לצירוף הלינארי המתאים של איברי התמונות שלהם</figcaption>
-:::
 
 ::: exercise
 האם $T:\mathbb{R}^3\to M_{2\times 2}(\mathbb{R})$ המוגדרת ע"י $$T\begin{pmatrix}x\\y\\z\end{pmatrix}=\begin{pmatrix}
@@ -183,14 +179,6 @@ $T$ אינה לינארית. הדרך הפשוטה ביותר להראות זא�
     y \\
     x
     \end{pmatrix}$$ כאן המשמעות הגיאומטרית של פעולת $T_A$ היא שיקוף ביחס לישר $y=x$.
-
-![שיקוף הוקטור ביחס לישר](images/Reflection.png){#fig-Reflection width="50%" fig-align="center"}
-:::
-
-::: {#fig-Rotation .figure}
-![](simulations/Rotation.html?embed=1){width=800 height=800}
-<figcaption>סימולציה - סיבוב וקטור בזווית</figcaption>
-:::
 
 ::: exercise
 הראו כי $T:\mathbb{R}^3\to\mathbb{R}^3$ הנתונה ע"י $$T\begin{pmatrix}x\\y\\z\end{pmatrix}=\begin{pmatrix}2x+5y+z\\3x-y+2z\\y-5z\end{pmatrix}$$ היא ה"ל.
@@ -414,10 +402,6 @@ $$\begin{aligned}
 
  השוויון האחרון נובע מכך שלכל $1\leq j\leq n$, הוקטור $Ae_j$ הוא בדיוק העמודה ה- $j$ של $A$.
 
-:::
-::: {#fig-KerIm .figure}
-![](simulations/KerIm.html?embed=1){width=800 height=800}
-<figcaption>עבור ה"ל המתאימה למטריצה ריבועית, ניתן להציג את הגרעין (אדום) והתמונה (כחול) באותה מערכת צירים</figcaption>
 :::
 
 ::: exercise
