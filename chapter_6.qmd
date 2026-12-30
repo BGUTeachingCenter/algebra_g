@@ -153,10 +153,6 @@ $$\begin{pmatrix}
 ::: example
 ב- $\mathbb{R}^2$ נסתכל על $W_1=\mathop{\mathrm{Span}}((1,0)), W_2=\mathop{\mathrm{Span}}((0,1))$. אז מתקיים $$,W_1\cup W_2=\Set{(t,0)|t\in\mathbb{R}}\cup\Set{(0,s)|s\in\mathbb{R}}$$ שזה איחוד של שני ישרים (ציר $x$ וציר $y$). מתקיים $(1,0),(0,1)\in W_1\cup W_2$, אך עבור החיבור נקבל $(1,0)+(0,1)=(1,1)\notin W_1\cup W_2$ כפי שרואים באיור למטה. לכן, אין סגירות לחיבור ו- $W_1\cup W_2$ אינו תת-מרחב.
 
-<figure id="fig:UnionNotClosed">
-<img src="images/UnionNotClosed.png" style="width:60.0%" />
-<figcaption>שני הוקטורים שייכים לאיחוד של תת-המרחבים (שני הצירים), אך סכומם נמצא מחוץ לאיחוד</figcaption>
-</figure>
 :::
 
 ::: exercise
