@@ -541,7 +541,7 @@ $\det(A)=2\neq 0$).
 ::: remark
 מהמשפט נובע כי $$.\dim(\mathop{\mathrm{Im}}(T))=\dim(V)-\dim(\mathop{\mathrm{Ker}}(T))\leq\dim(V)$$ זהו חסם לא טריוויאלי. כבר היו לנו חסמים טריוויאליים: $\dim(\mathop{\mathrm{Ker}}(T))\leq\dim(V)$ וגם $\dim(\mathop{\mathrm{Im}}(T))\leq\dim(W)$ כי $\mathop{\mathrm{Ker}}(T)\subseteq V,\mathop{\mathrm{Im}}(T)\subseteq W$.
 
-יש גם דרך אינטואיטיבית לחשוב על אי-השוויון $\dim(\mathop{\mathrm{Im}}(T))\leq\dim(V)$: מימד התמונה לא יכול לעלות על מימד התחום כי $T$ שולחת כל וקטור בתחום לוקטור יחיד בתמונה. למשל, ישר לא יכול להפוך למישור באופן כזה.
+יש גם דרך אינטואיטיבית לחשוב על אי-השוויון $\dim(\mathop{\mathrm{Im}}(T))\leq\dim(V)$: מימד התמונה לא יכול לעלות על מימד התחום כי $T$ שולחת כל וקטור בתחום לוקטור יחיד בתמונה.
 :::
 ::: exercise
 הוכיחו או הפריכו:
